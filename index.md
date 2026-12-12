@@ -1,0 +1,12 @@
+# CodingBase
+
+*A knowledge base for programming and computational problem-solving.*
+
+This book is under development. All individual topic pages are currently placeholders.
+
+- [Foundations](topics/foundations/index.md)
+- [Representation](topics/representation/index.md)
+- [Operations](topics/operations/index.md)
+- [Problem-solving](topics/problem-solving/index.md)
+
+[Concept index](concepts.md) · [Reading guide](reading-guide.md) · [DSA Concepts](https://wcchin.github.io/dsa-concepts/)

@@ -1,0 +1,156 @@
+# Topic inventory
+
+All topics are provisional placeholders. Category pages are navigation overviews.
+
+## Foundations
+
+### Computational thinking
+
+- Computation
+- Computational thinking
+- Algorithms
+- Pseudocode
+- Abstraction and decomposition
+
+### Computing fundamentals
+
+- Computer and memory
+- Binary representation
+- Program execution
+- Input–process–output model
+
+### Programming languages
+
+- Programming languages
+- Python
+- Syntax and semantics
+- Programming environments
+
+## Representation
+
+### Values and data types
+
+- Values and literals
+- Integers
+- Floating-point numbers
+- Boolean values
+- Strings
+- None
+- Type conversion
+
+### Variables and objects
+
+- Variables
+- Objects and references
+- Mutability and immutability
+- Copying and aliasing
+
+### Collections
+
+- Lists
+- Tuples
+- Dictionaries
+- Sets
+- Nested collections
+
+### Persistent data
+
+- Files
+- Text files
+- CSV files
+- Structured records
+
+### Visual representation
+
+- Tables
+- Charts and plots
+
+## Operations
+
+### Expressions and statements
+
+- Expressions and statements
+- Assignment
+- Arithmetic operations
+- Comparison operations
+- Logical operations
+- Operator precedence
+
+### Control flow
+
+- Sequential execution
+- Conditional statements
+- For loops
+- While loops
+- Nested control structures
+- Break and continue
+
+### Functions
+
+- Functions
+- Parameters and arguments
+- Return values
+- Variable scope
+- Built-in functions
+- Modules and imports
+
+### Data manipulation
+
+- Indexing
+- Slicing
+- Membership
+- String manipulation
+- Collection manipulation
+- Input and output
+- File operations
+
+### Recursion
+
+- Recursive functions
+- Base and recursive cases
+- Call stack
+
+## Problem-solving
+
+### Problem formulation
+
+- Problem definition
+- Inputs and outputs
+- Requirements and constraints
+- Problem decomposition
+
+### Programming patterns
+
+- Counting
+- Accumulation
+- Filtering
+- Transformation
+- Finding minimum and maximum
+- Frequency counting
+- Grouping
+- Validation
+- Simulation
+
+### Algorithms
+
+- Linear search
+- Binary search
+- Basic sorting
+- Basic algorithm efficiency
+
+### Testing and debugging
+
+- Code tracing
+- Programming errors
+- Debugging
+- Test cases
+- Edge cases
+- Assertions
+
+### Program design
+
+- Modular programming
+- Code readability
+- Documentation
+- Program development process
+
