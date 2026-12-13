@@ -147,7 +147,9 @@ project:
 site:
   template: book-theme
   options:
-    logo_text: CodingBase
+    logo: assets/logo.png
+    logo_text: Coding-Base
+    favicon: assets/favicon.ico
     style: assets/custom.css
   parts:
     footer: assets/page-footer.md
