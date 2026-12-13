@@ -1,0 +1,13 @@
+# Browser-based Python practice — pilot
+
+One exercise on For loops. Keep the existing topic template until the pilot is verified. The shared editor is an iframe, using plain HTML/CSS/JS and a module Web Worker with a pinned Pyodide CDN release. The runtime loads only on Run. Stop terminates the worker; Reset restores starter code. Runs use fresh globals, although imported module state can persist until reset. No input(), third-party packages, grading, saved progress or notebook support in this pilot. The iframe URL currently targets the published GitHub Pages site; standalone local testing can serve assets/practice via a local HTTP server.
+
+## Acceptance checks
+
+- Pages build succeeds and practice/index.html is deployed with its CSS and JS files.
+- For loops page renders a readable inline editor and the standalone link works.
+- Run starter prints 0, 2, 4, 6, 8; modify to odd values and rerun.
+- Syntax errors are shown; infinite loops can be stopped and automatically time out; rerun works after Stop; Reset restores starter.
+- Test first load and keyboard/mobile usability. No Python download until Run.
+
+After passing these checks, choose a reusable exercise-data format and update the topic template. Do not expand the exercise inventory before validation.

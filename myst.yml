@@ -1,5 +1,7 @@
 version: 1
 project:
+  static_files:
+    - assets/practice
   title: CodingBase
   subtitle: Learn, understand and apply programming
   github: wcchin/coding-base
