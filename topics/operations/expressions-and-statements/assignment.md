@@ -1,37 +1,70 @@
 # Assignment
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Variables](../../representation/variables-and-objects/variables.md).
 
 ## Overview
 
-TODO: Define the topic.
+Trace assignment and use it to update a program's state.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Programs often need to maintain and update totals or other intermediate values.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Python evaluates the expression on the right of `=` before binding the name on the left to the result. Assignment is an action, not a mathematical equality claim.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+
+```python
+total = 10
+total = total + 5
+print(total)
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Calculate household expenditure and update it with a new purchase.
+```python
+food = 12
+travel = 4
+total = food + travel
+print(total)
+total = total + 3
+print(total)
+```
+
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+`total = total + 5` is valid if total already exists. `=` is assignment, not the comparison operator `==`. Updating food later does not automatically update total.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Household total
+
+Define food, transport and utilities expenses of 12, 4 and 8 dollars; print their total, then add a new 3-dollar expense and print the updated total.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=%23%20Define%20expenses%20here%0A
+:width: 100%
+:title: Create — Household total
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Use named values and update the total.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Expected: 24 and 27 on separate lines.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Variables](../../representation/variables-and-objects/variables.md)
+- [Objects and references](../../representation/variables-and-objects/objects-and-references.md)

@@ -1,37 +1,64 @@
 # Floating-point numbers
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md).
 
 ## Overview
 
-TODO: Define the topic.
+Recognise `float` values and their approximate representation.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Measurements and prices can have fractional parts.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A float represents a number with finite binary precision. Some decimal fractions cannot be represented exactly; arithmetic can expose rounding differences.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+
+```python
+print(2.5 + 1.25)
+print(0.1 + 0.2)
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Estimate the cost of three meals at 4.50 each.
+```python
+print(3 * 4.50)
+```
+
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not assume every decimal fraction is exact. For exact money calculations, integer cents are a useful alternative; formatting for display does not change underlying precision.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Fractional values
+
+Predict whether both lines print exactly the same text.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=print(0.3)%0Aprint(0.1%20%2B%200.2)
+:width: 100%
+:title: Predict — Fractional values
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Binary floating-point approximation matters.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Typically 0.3 and 0.30000000000000004.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Integers](integers.md)
+- [Values and literals](values-and-literals.md)

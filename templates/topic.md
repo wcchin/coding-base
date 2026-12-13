@@ -30,7 +30,7 @@ TODO: Explain common misconceptions and errors.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+Add Predict, Modify and Create activities as appropriate. See [exercise authoring guide](../planning/exercise-authoring.md). Non-executable reasoning tasks can remain ordinary Markdown.
 
 ## Related topics
 

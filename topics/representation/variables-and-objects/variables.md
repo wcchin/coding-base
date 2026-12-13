@@ -1,37 +1,69 @@
 # Variables
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](../values-and-data-types/values-and-literals.md).
 
 ## Overview
 
-TODO: Define the topic.
+Use names to refer to values and trace changes to those bindings.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Named quantities make programs readable and allow reuse.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A variable in Python is a name bound to an object. Assignment creates or changes a binding. A name is not a fixed-type storage box. Identifiers are case-sensitive; beginners should use descriptive letters, digits (not first), and underscores, avoiding keywords.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+
+```python
+fare = 2
+print(fare)
+fare = 3
+print(fare)
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Name each expense before calculating a total.
+```python
+food = 12
+transport = 4
+total = food + transport
+print(total)
+```
+
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+`Fare` and `fare` are different names. Reading an unbound name raises NameError. Reassigning a name does not automatically recompute earlier results.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Changing a binding
+
+Trace the value of x after each assignment.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=x%20%3D%204%0Ay%20%3D%20x%0Ax%20%3D%209%0Aprint(x%2C%20y)
+:width: 100%
+:title: Predict — Changing a binding
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Track each name separately.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Expected: 9 4.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Objects and references](objects-and-references.md)
+- [Assignment](../../operations/expressions-and-statements/assignment.md)

@@ -22,7 +22,7 @@
   } catch (_) { /* Cross-origin frames inherit the browser colour scheme. */ }
 })();
 const $ = id => document.getElementById(id);
-const starter = "for i in range(5):\n    print(i * 2)";
+const starter = new URLSearchParams(location.search).get("code") ?? "for i in range(5):\n    print(i * 2)";
 const code = $("code"), output = $("output");
 let worker = null, timer = null, busy = false, count = 0;
 code.value = starter;

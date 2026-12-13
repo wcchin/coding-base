@@ -1,37 +1,68 @@
 # Integers
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md).
 
 ## Overview
 
-TODO: Define the topic.
+Represent whole-number quantities with `int`.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Counts and quantities often require exact whole-number arithmetic.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Python integers represent positive, negative and zero whole numbers, with arbitrary precision subject to memory. Arithmetic can produce a different type.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+
+```python
+print(7 + 3)
+print(7 - 3)
+print(7 * 3)
+print(7 / 3)
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+A household buys three items costing 4 dollars each.
+```python
+quantity = 3
+price = 4
+print(quantity * price)
+```
+
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+`/` produces a float even when the result is mathematically integral. Do not put quotes around a number intended for arithmetic.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Item count
+
+Modify the example for five items costing 4 each.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=print(3%20*%204)
+:width: 100%
+:title: Modify — Item count
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Change the count.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Expected: 20.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Floating-point numbers](floating-point-numbers.md)
+- [Values and literals](values-and-literals.md)

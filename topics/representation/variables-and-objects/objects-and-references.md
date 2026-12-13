@@ -1,37 +1,63 @@
 # Objects and references
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Variables](variables.md).
 
 ## Overview
 
-TODO: Define the topic.
+Distinguish names from the objects to which they refer.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Understanding bindings prepares students for later collection mutation and function arguments.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A name refers to an object. More than one name can refer to the same object. Assignment binds a name to the object produced by the right-hand expression; it does not generally copy the object. With immutable numbers, arithmetic creates or obtains a result object rather than changing the original number.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+Trace names and values; do not infer physical memory addresses.
+```python
+a = 10
+b = a
+a = 20
+print(a, b)
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+After b = a, both names refer to the value 10. After a = 20, a refers to 20 while b still refers to 10.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not assume a and b become permanently linked. Mutable objects introduce additional behaviour covered later.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Two names
+
+Predict what is printed after one name is rebound.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=a%20%3D%203%0Ab%20%3D%20a%0Ab%20%3D%20b%20%2B%202%0Aprint(a%2C%20b)
+:width: 100%
+:title: Predict — Two names
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Assignment changes the target name.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Expected: 3 5.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Variables](variables.md)
+- [Assignment](../../operations/expressions-and-statements/assignment.md)
+- [Mutability and immutability](mutability-and-immutability.md)

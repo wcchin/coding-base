@@ -1,37 +1,66 @@
 # Strings
 
-*Status: planned — content not yet developed.*
+*Status: draft — pilot reading, pending review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md).
 
 ## Overview
 
-TODO: Define the topic.
+Represent text using `str`.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Names, labels and identifiers may look numeric but need text representation.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A string is an immutable sequence of Unicode characters. Quotes delimit string literals; they are not part of the value.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+
+```python
+print("Bus")
+print("Bus" + " fare")
+print("007")
+```
+
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Keep the leading zero in an identifier by storing it as text.
+```python
+route = "007"
+print(route)
+```
+
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Text containing digits is not automatically a number. `"5" + "2"` produces `52`.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Label an expense
+
+Change the labels to print Bus fare.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=print(%22Train%22%20%2B%20%22%20ticket%22)
+:width: 100%
+:title: Modify — Label an expense
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Change both string literals.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Use `print("Bus" + " fare")`.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Values and literals](values-and-literals.md)
+- [Variables](../variables-and-objects/variables.md)

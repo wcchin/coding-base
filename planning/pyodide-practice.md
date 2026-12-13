@@ -15,3 +15,7 @@ After passing these checks, choose a reusable exercise-data format and update th
 ## Theme integration
 
 The embedded editor follows the book's light/dark class and iframe colour scheme. A same-origin observer updates the editor on theme changes without resetting code or output; the standalone editor follows browser preferences. Verify both theme switches on the published For loops page.
+
+## Second iteration
+
+Starter code now comes from the iframe URL query parameter. Three independent PMC exercises are provided on For loops; see exercise-authoring.md. Browser validation of this iteration is pending.
