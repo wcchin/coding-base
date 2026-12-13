@@ -7,3 +7,7 @@
 
 /* Inline Python practice prototype. */
 iframe[src*="/practice/index.html"] { width: 100%; height: 420px; border: 1px solid #8885; border-radius: 8px; }
+
+/* Propagate the book's effective theme into the embedded practice document. */
+iframe[src*="/practice/index.html"] { color-scheme: light; }
+.dark iframe[src*="/practice/index.html"] { color-scheme: dark; }

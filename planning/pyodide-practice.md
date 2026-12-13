@@ -11,3 +11,7 @@ One exercise on For loops. Keep the existing topic template until the pilot is v
 - Test first load and keyboard/mobile usability. No Python download until Run.
 
 After passing these checks, choose a reusable exercise-data format and update the topic template. Do not expand the exercise inventory before validation.
+
+## Theme integration
+
+The embedded editor follows the book's light/dark class and iframe colour scheme. A same-origin observer updates the editor on theme changes without resetting code or output; the standalone editor follows browser preferences. Verify both theme switches on the published For loops page.

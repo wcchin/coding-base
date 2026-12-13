@@ -1,4 +1,26 @@
 "use strict";
+// Follow the effective book theme when embedded on the same origin.
+// Standalone or sandboxed frames retain their browser colour preference.
+(function syncTheme() {
+  if (window.parent === window) return;
+  try {
+    const doc = window.parent.document;
+    const root = doc.documentElement;
+    function update() {
+      const frame = window.frameElement;
+      const style = frame ? window.parent.getComputedStyle(frame) : null;
+      const scheme = style?.colorScheme;
+      const dark = root.classList.contains("dark") || doc.body?.classList.contains("dark");
+      document.documentElement.dataset.theme = scheme === "dark" || scheme === "light" ? scheme : dark ? "dark" : "light";
+    }
+    update();
+    const observer = new MutationObserver(update);
+    observer.observe(root, {attributes:true, attributeFilter:["class","style","data-theme","data-color-mode"]});
+    if (doc.body) observer.observe(doc.body, {attributes:true, attributeFilter:["class","style","data-theme","data-color-mode"]});
+    window.parent.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",update);
+    window.addEventListener("pagehide",()=>observer.disconnect(),{once:true});
+  } catch (_) { /* Cross-origin frames inherit the browser colour scheme. */ }
+})();
 const $ = id => document.getElementById(id);
 const starter = "for i in range(5):\n    print(i * 2)";
 const code = $("code"), output = $("output");
