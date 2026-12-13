@@ -147,7 +147,7 @@ project:
 site:
   template: book-theme
   options:
-    logo: assets/logo.png
+    logo: assets/codingbase-logo.png
     logo_text: Coding-Base
     favicon: assets/favicon.ico
     style: assets/custom.css
