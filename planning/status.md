@@ -5,7 +5,8 @@
 - [ ] Verify deployed website and navigation
 - [ ] Develop eight pilot pages: Computational thinking, Variables, Lists, Assignment, For loops, Functions, Accumulation, Debugging
 - [x] Draft versioned Content Authoring Guide
-- [ ] Refine Variables and For loops as representative pilots; instructor reviews against guide
+- [x] Refine Variables and For loops as representative draft pilots under guide v1.1
+- [ ] Instructor reviews both pilot pages; confirm editorial baseline and complete browser/build checks before scaling
 - [ ] Review page template and cross-links
 - [x] Add eight benchmark-related reference topics with draft readings: Sequences, Abstract data types, Matrices and multidimensional collections, Multiple representations, Higher-order functions, Sequence processing, Divide and conquer, Abstraction barriers
 - [ ] Review the eight new reference readings and validate worked examples and exercises
