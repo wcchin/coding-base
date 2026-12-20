@@ -52,6 +52,9 @@ Browse by domain and category.
 - [Dictionaries](topics/representation/collections/dictionaries.md)
 - [Sets](topics/representation/collections/sets.md)
 - [Nested collections](topics/representation/collections/nested-collections.md)
+- [Sequences](topics/representation/collections/sequences.md)
+- [Abstract data types](topics/representation/collections/abstract-data-types.md)
+- [Matrices and multidimensional collections](topics/representation/collections/matrices.md)
 
 ### Persistent data
 
@@ -64,6 +67,10 @@ Browse by domain and category.
 
 - [Tables](topics/representation/visual-representation/tables.md)
 - [Charts and plots](topics/representation/visual-representation/charts-and-plots.md)
+
+### Cross-cutting representation topics
+
+- [Multiple representations](topics/representation/multiple-representations.md)
 
 ## Operations
 
@@ -92,6 +99,7 @@ Browse by domain and category.
 - [Return values](topics/operations/functions/return-values.md)
 - [Variable scope](topics/operations/functions/variable-scope.md)
 - [Built-in functions](topics/operations/functions/built-in-functions.md)
+- [Higher-order functions](topics/operations/functions/higher-order-functions.md)
 - [Modules and imports](topics/operations/functions/modules-and-imports.md)
 
 ### Data manipulation
@@ -101,6 +109,7 @@ Browse by domain and category.
 - [Membership](topics/operations/data-manipulation/membership.md)
 - [String manipulation](topics/operations/data-manipulation/string-manipulation.md)
 - [Collection manipulation](topics/operations/data-manipulation/collection-manipulation.md)
+- [Sequence processing](topics/operations/data-manipulation/sequence-processing.md)
 - [Input and output](topics/operations/data-manipulation/input-and-output.md)
 - [File operations](topics/operations/data-manipulation/file-operations.md)
 
@@ -135,6 +144,7 @@ Browse by domain and category.
 
 - [Linear search](topics/problem-solving/algorithms/linear-search.md)
 - [Binary search](topics/problem-solving/algorithms/binary-search.md)
+- [Divide and conquer](topics/problem-solving/algorithms/divide-and-conquer.md)
 - [Basic sorting](topics/problem-solving/algorithms/basic-sorting.md)
 - [Basic algorithm efficiency](topics/problem-solving/algorithms/basic-algorithm-efficiency.md)
 
@@ -150,6 +160,7 @@ Browse by domain and category.
 ### Program design
 
 - [Modular programming](topics/problem-solving/program-design/modular-programming.md)
+- [Abstraction barriers](topics/problem-solving/program-design/abstraction-barriers.md)
 - [Code readability](topics/problem-solving/program-design/code-readability.md)
 - [Documentation](topics/problem-solving/program-design/documentation.md)
 - [Program development process](topics/problem-solving/program-design/program-development-process.md)

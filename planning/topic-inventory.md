@@ -1,6 +1,6 @@
 # Topic inventory
 
-All topics are provisional placeholders. Category pages are navigation overviews.
+The inventory includes planned and draft reference readings. Category pages are navigation overviews. See development status for readiness.
 
 ## Foundations
 
@@ -52,6 +52,9 @@ All topics are provisional placeholders. Category pages are navigation overviews
 - Dictionaries
 - Sets
 - Nested collections
+- Sequences
+- Abstract data types
+- Matrices and multidimensional collections
 
 ### Persistent data
 
@@ -64,6 +67,10 @@ All topics are provisional placeholders. Category pages are navigation overviews
 
 - Tables
 - Charts and plots
+
+### Cross-cutting representation topics
+
+- Multiple representations
 
 ## Operations
 
@@ -92,6 +99,7 @@ All topics are provisional placeholders. Category pages are navigation overviews
 - Return values
 - Variable scope
 - Built-in functions
+- Higher-order functions
 - Modules and imports
 
 ### Data manipulation
@@ -101,6 +109,7 @@ All topics are provisional placeholders. Category pages are navigation overviews
 - Membership
 - String manipulation
 - Collection manipulation
+- Sequence processing
 - Input and output
 - File operations
 
@@ -135,6 +144,7 @@ All topics are provisional placeholders. Category pages are navigation overviews
 
 - Linear search
 - Binary search
+- Divide and conquer
 - Basic sorting
 - Basic algorithm efficiency
 
@@ -150,6 +160,7 @@ All topics are provisional placeholders. Category pages are navigation overviews
 ### Program design
 
 - Modular programming
+- Abstraction barriers
 - Code readability
 - Documentation
 - Program development process

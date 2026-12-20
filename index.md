@@ -2,7 +2,7 @@
 
 *A knowledge base for programming and computational problem-solving.*
 
-This book is under development. All individual topic pages are currently placeholders.
+This book is under development. Some topic pages are draft readings; others remain placeholders. Draft content is pending editorial review.
 
 - [Foundations](topics/foundations/index.md)
 - [Representation](topics/representation/index.md)

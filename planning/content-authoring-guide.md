@@ -1,0 +1,87 @@
+# CodingBase Content Authoring Guide
+
+Version 1.0 — working editorial standard, 20 December 2026. Review after the first two complete pilot pages.
+
+## 1. Purpose and audience
+
+CodingBase is a course-independent knowledge base for programming and computational problem-solving. Its immediate audience includes absolute beginners and non-computing majors; write for independent learning and future reference, not only for one semester. Python 3 is the initial implementation language. Explain general concepts in transferable terms, then make language-specific behavior explicit.
+
+The four domains are Foundations (how computation works), Representation (how information is modeled), Operations (how information is processed), and Problem-solving (how concepts are combined). Retain the inventory and existing paths unless a demonstrated gap warrants change. One page should answer one principal conceptual question. Link rather than duplicate an explanation owned by another page.
+
+Course-specific lecture sequences, assessment materials and student data belong in private course repositories. CodingBase is broader than the CMS syllabus: prepare both core (P0) and supplementary benchmark (P1) readings; defer P2 enrichment until priorities are met. These priorities are internal scheduling labels, not difficulty labels or declarations that topics are compulsory or examinable. CS1010HS slides, videos and labs must independently and explicitly cover all CMS requirements. Do not substitute a CodingBase link for instruction.
+
+## 2. Inputs to each generation batch
+
+Before writing, read the current topic inventory, actual target page, this guide, [topic template](../templates/topic.md), [exercise authoring guide](exercise-authoring.md), and relevant existing prerequisite/related pages. For a course-prioritized batch, use the current private syllabus mapping as scheduling context without publishing private assessment or planning content.
+
+Record the topic's scope, prerequisites, desired learner outcomes and priority. Identify overlaps or missing dependencies. Update existing pages in place, preserving correct material, links and working exercises; do not overwrite reviewed content or change unrelated files. Propose genuine scope changes before adding more topics.
+
+## 3. Standard page structure
+
+Use the template and retain this consistent order where useful. Headings should make a page easy to consult; omit a section only when genuinely inapplicable.
+
+| Section | Authoring instruction |
+|---|---|
+| Title and prerequisites | Plain topic title. Link the minimum concepts needed to understand the page; avoid chronological/week references. |
+| Overview | Define the concept accurately and state the learner's immediate task or capability. |
+| Motivation | Explain what problem the concept addresses; use a concrete situation when helpful. |
+| Concept | Develop the mental model, explain behavior and constraints, articulate how/why it works, and distinguish closely related concepts. |
+| Implementation | Show minimal Python 3 syntax and explain its behavior. Omit if the topic is genuinely language-independent or non-executable. |
+| Examples | Build from a small worked example to a realistic application where it adds meaning. Trace changes or explain outputs. |
+| Common mistakes | Identify plausible novice misconceptions, demonstrate the failure or incorrect assumption and show the correction. |
+| Practice | A small number of purposeful Predict, Modify and Create activities as appropriate; include self-checks and hints. |
+| Related topics | Link complementary concepts and next useful steps. |
+
+Keep readings focused: typically 500–900 words plus code for a substantial programming concept; shorter is appropriate for small concepts, and longer only when the explanation genuinely needs it. Do not add filler to meet a length target. Use clear prose, descriptive headings and consistent terminology.
+
+## 4. Pedagogical standards
+
+- Start from the conceptual purpose, not a catalogue of syntax. Distinguish semantic behavior from implementation.
+- Assume a novice who can follow prerequisites, but does not know undeclared notation, Python features, algorithms or disciplinary jargon.
+- Explain code using mental models: values, name binding, objects, references, control flow, call frames, representations and state changes.
+- Use plain language without misleading analogies. In Python a variable is a name bound to an object; distinguish rebinding from mutation, equality from identity, parameter binding/object sharing from traditional call by reference, and syntax from runtime behavior.
+- Use meaningful examples, including everyday contexts and occasional geography, environment or social-science examples. Keep the general programming principle central. State units and assumptions where relevant, and use small synthetic data.
+- Show a concrete worked trace when the state changes (e.g., loop counters, accumulator values, nested references, recursion). A small table is often clearest; use a diagram only when it clarifies the relationship and label it accurately.
+- Introduce one new idea at a time; avoid comprehensions, advanced library calls or clever shortcuts when a beginner's loop or function teaches the intended concept better. Advanced alternatives can be clearly separated.
+- Treat testing and debugging as recurring practices. Include normal, boundary and invalid-input cases where relevant; explicitly state preconditions and error behavior.
+
+## 5. Python examples and practice
+
+Use self-contained Python 3 examples that run as displayed. Prefer standard library and built-ins; avoid installations, network dependencies, machine-specific paths and non-determinism. Label intentionally erroneous or incomplete examples so they are not mistaken for runnable solutions. Use descriptive snake_case names and consistent indentation, no unnecessary boilerplate, and verify outputs against the explanation. Separate input, printed output and return values. If an example uses files, provide a tiny reproducible fixture and describe file handling.
+
+Use the [Predict–Modify–Create exercise authoring guide](exercise-authoring.md) for interactive practice:
+
+- **Predict:** ask learners to reason or trace before running, not merely observe output.
+- **Modify:** give a meaningful change to working or incomplete code and specify the desired behavior.
+- **Create:** state inputs/outputs or acceptance criteria; give minimal scaffolding.
+- Use the existing MyST iframe and Pyodide practice editor for short executable tasks when appropriate. Conceptual, tracing and design tasks can remain ordinary Markdown.
+- Keep hints optional and solutions/checks in dropdowns, never expose private assessment questions or answers.
+- Verify URL encoding, expected outputs and the actual browser editor. No claim of browser validation until tested. Use independent runnable plain code where an iframe does not materially help.
+
+## 6. Editorial and technical quality gates
+
+Before a page is proposed for review:
+
+- [ ] Scope matches the topic and no prerequisite is used without explanation or a link.
+- [ ] Definitions, terminology, behavior, examples and claims are accurate.
+- [ ] The mental model and motivation are understandable to a beginner.
+- [ ] Every runnable code example executes and outputs match; intentionally failing snippets are labelled.
+- [ ] Practice instructions and checks are unambiguous and consistent with examples.
+- [ ] Prerequisite and related links resolve; navigation and inventory match new paths.
+- [ ] MyST syntax builds successfully; interactive examples are tested where present.
+- [ ] No unlicensed copied content, student/private materials, invented facts, or unresolved TODO in the assigned reading.
+- [ ] Review language, accessibility, visual clarity and mobile layout where relevant.
+
+Use author-created examples and cite external material when actually relied on. The content licence awaits author confirmation; do not assume a licence or copy proprietary examples.
+
+Use status labels honestly: **planned** = scope/placeholder; **draft** = written, awaiting review; **reviewed** = the instructor has accepted editorial/pedagogical quality and relevant checks have passed. Do not imply official approval or mark draft content reviewed merely because AI wrote or executed code. Record build or interactive testing limitations.
+
+## 7. AI-assisted workflow and responsibilities
+
+1. **Instructor and assistant:** agree on scope, priorities and two pilot pages. Start with Variables (mental model) and For loops (execution and practice).
+2. **Assistant:** inspect current files; draft or refine the two pages following this guide; check examples, exercises, links and build as available. Provide a concise review summary and outstanding limitations.
+3. **Instructor:** review representative pages for accessibility, conceptual depth, terminology, example relevance, exercise difficulty and desired length. Give targeted feedback rather than line-editing all subsequent pages.
+4. **Assistant:** incorporate accepted feedback into the guide and template, record the approved pilot standard, then author small batches in prerequisite/teaching-priority order. Reuse content rather than duplicate it in slides.
+5. **Instructor and assistant:** check one representative page per new topic type and resolve flagged issues. Review the coverage matrix for each planned course week. Publish verified changes in small, traceable commits; keep draft status visible until acceptance.
+
+**Stopping rule:** once the first two pilot pages meet the quality gates and the instructor confirms their style/depth, freeze this editorial baseline for the next batch. Do not redesign the hierarchy, toolchain or teaching framework merely to improve an already usable draft. Change the guide only to resolve recurring substantive problems; keep optional enhancements in the backlog.

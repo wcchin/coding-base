@@ -7,3 +7,4 @@
 - [Collections](collections/index.md)
 - [Persistent data](persistent-data/index.md)
 - [Visual representation](visual-representation/index.md)
+- [Multiple representations](multiple-representations.md)

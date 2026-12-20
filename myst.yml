@@ -57,6 +57,9 @@ project:
       - file: topics/representation/collections/dictionaries.md
       - file: topics/representation/collections/sets.md
       - file: topics/representation/collections/nested-collections.md
+      - file: topics/representation/collections/sequences.md
+      - file: topics/representation/collections/abstract-data-types.md
+      - file: topics/representation/collections/matrices.md
     - file: topics/representation/persistent-data/index.md
       children:
       - file: topics/representation/persistent-data/files.md
@@ -67,6 +70,7 @@ project:
       children:
       - file: topics/representation/visual-representation/tables.md
       - file: topics/representation/visual-representation/charts-and-plots.md
+    - file: topics/representation/multiple-representations.md
   - file: topics/operations/index.md
     children:
     - file: topics/operations/expressions-and-statements/index.md
@@ -92,6 +96,7 @@ project:
       - file: topics/operations/functions/return-values.md
       - file: topics/operations/functions/variable-scope.md
       - file: topics/operations/functions/built-in-functions.md
+      - file: topics/operations/functions/higher-order-functions.md
       - file: topics/operations/functions/modules-and-imports.md
     - file: topics/operations/data-manipulation/index.md
       children:
@@ -100,6 +105,7 @@ project:
       - file: topics/operations/data-manipulation/membership.md
       - file: topics/operations/data-manipulation/string-manipulation.md
       - file: topics/operations/data-manipulation/collection-manipulation.md
+      - file: topics/operations/data-manipulation/sequence-processing.md
       - file: topics/operations/data-manipulation/input-and-output.md
       - file: topics/operations/data-manipulation/file-operations.md
     - file: topics/operations/recursion/index.md
@@ -130,6 +136,7 @@ project:
       children:
       - file: topics/problem-solving/algorithms/linear-search.md
       - file: topics/problem-solving/algorithms/binary-search.md
+      - file: topics/problem-solving/algorithms/divide-and-conquer.md
       - file: topics/problem-solving/algorithms/basic-sorting.md
       - file: topics/problem-solving/algorithms/basic-algorithm-efficiency.md
     - file: topics/problem-solving/testing-and-debugging/index.md
@@ -143,6 +150,7 @@ project:
     - file: topics/problem-solving/program-design/index.md
       children:
       - file: topics/problem-solving/program-design/modular-programming.md
+      - file: topics/problem-solving/program-design/abstraction-barriers.md
       - file: topics/problem-solving/program-design/code-readability.md
       - file: topics/problem-solving/program-design/documentation.md
       - file: topics/problem-solving/program-design/program-development-process.md

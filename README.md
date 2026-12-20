@@ -1,6 +1,6 @@
 # CodingBase
 
-A course-independent Jupyter Book 2 knowledge base for programming and computational problem-solving, initially supporting CS1010HS. 90 topic placeholders organised into four domains.
+A course-independent Jupyter Book 2 knowledge base for programming and computational problem-solving, initially supporting CS1010HS. 98 individual topic pages (planned and draft) organised into four domains.
 
 ## Local preview
 
@@ -19,4 +19,4 @@ Select Settings → Pages → Source → GitHub Actions. Push to main or manuall
 
 ## Editorial guide
 
-See [topic inventory](planning/topic-inventory.md), [status](planning/status.md) and [topic template](templates/topic.md). Do not include private course materials or assessment solutions. Licensing to be confirmed by the author.
+See the [Content Authoring Guide](planning/content-authoring-guide.md), [topic inventory](planning/topic-inventory.md), [status](planning/status.md) and [topic template](templates/topic.md). Do not include private course materials or assessment solutions. Licensing to be confirmed by the author.
