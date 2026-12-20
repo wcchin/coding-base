@@ -1,6 +1,6 @@
 # CodingBase Content Authoring Guide
 
-Version 1.0 — working editorial standard, 20 December 2026. Review after the first two complete pilot pages.
+Version 1.1 — working editorial standard, 20 December 2026. Review after the first two complete pilot pages.
 
 ## 1. Purpose and audience
 
@@ -29,7 +29,7 @@ Use the template and retain this consistent order where useful. Headings should 
 | Implementation | Show minimal Python 3 syntax and explain its behavior. Omit if the topic is genuinely language-independent or non-executable. |
 | Examples | Build from a small worked example to a realistic application where it adds meaning. Trace changes or explain outputs. |
 | Common mistakes | Identify plausible novice misconceptions, demonstrate the failure or incorrect assumption and show the correction. |
-| Practice | A small number of purposeful Predict, Modify and Create activities as appropriate; include self-checks and hints. |
+| Practice | Optional, when useful: a small number of purposeful Predict, Modify and Create activities; consider Socratic questioning to support reasoning; include self-checks and hints. |
 | Related topics | Link complementary concepts and next useful steps. |
 
 Keep readings focused: typically 500–900 words plus code for a substantial programming concept; shorter is appropriate for small concepts, and longer only when the explanation genuinely needs it. Do not add filler to meet a length target. Use clear prose, descriptive headings and consistent terminology.
@@ -57,6 +57,12 @@ Use the [Predict–Modify–Create exercise authoring guide](exercise-authoring.
 - Use the existing MyST iframe and Pyodide practice editor for short executable tasks when appropriate. Conceptual, tracing and design tasks can remain ordinary Markdown.
 - Keep hints optional and solutions/checks in dropdowns, never expose private assessment questions or answers.
 - Verify URL encoding, expected outputs and the actual browser editor. No claim of browser validation until tested. Use independent runnable plain code where an iframe does not materially help.
+
+### Socratic inquiry in practice (optional)
+
+Keep the explanation-first topic structure and direct worked examples as the standard for reference readings. Consider Socratic inquiry only within practice activities, where it helps learners reason independently. Practice is optional for topics that do not benefit from exercises.
+
+Use one or a short sequence of purposeful questions to elicit predictions, reasoning, assumptions, counterexamples, alternative approaches or generalisation. For example, ask learners what a program will output, why, which assumption determines the result, and whether a small change would alter it. Invite learners to investigate or run code after reasoning, then check their understanding with an optional hint and a concise explanation. Do not turn all exercises into dialogues or force questioning where a direct task is clearer. Retain Predict–Modify–Create as the main practice framework; inquiry complements it rather than replacing it. Test this on the two pilot pages before scaling.
 
 ## 6. Editorial and technical quality gates
 
