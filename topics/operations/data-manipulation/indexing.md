@@ -1,37 +1,58 @@
 # Indexing
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Strings](../../representation/values-and-data-types/strings.md), [Lists](../../representation/collections/lists.md)
 
 ## Overview
 
-TODO: Define the topic.
+Indexing retrieves an individual item by position from a sequence. Python uses zero-based indexing, so the first item has index zero.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Indexing allows a program to locate, inspect or update specific observations, such as a daily temperature in a list.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+For a sequence of length n, non-negative indices run from 0 to n - 1. Negative indices count backwards from the end: -1 is the last item, and -n is the first. An empty sequence has no valid index. Python raises IndexError for an out-of-range access to a list or string.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+temperatures = [28, 31, 30]
+print(temperatures[0])   # 28
+print(temperatures[-1])  # 30
+temperatures[1] = 29
+print(temperatures)     # [28, 29, 30]
+```
+
+Lists support indexed assignment; strings do not because they are immutable.
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Suppose offsets represent locations on a line. To examine the preceding reading only when it exists, make the boundary condition explicit:
+
+```python
+levels = [10, 12, 16]
+for i in range(len(levels)):
+    if i > 0:
+        print(levels[i] - levels[i - 1])
+# 2
+# 4
+```
+
+At i = 0, using i - 1 would access the last item, which is valid Python but incorrect for this task. A check such as `0 <= index < len(levels)` enforces a deliberately non-negative index contract.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+The length is not a valid non-negative index. Negative indices may conceal an off-by-one error. For nested lists, check the chosen row and the length of that particular row rather than assuming every row has the same length.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+- Predict: which elements are returned by indices 0, -1 and -3 for a three-item list? What about 3?
+- Modify: calculate consecutive differences using a loop starting at index 1.
+- Create: write a function that returns the neighbours of a valid non-negative position in a list, excluding nonexistent neighbours. Test a single-element list and both ends of a longer one.
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+[Slicing](slicing.md), [Edge cases](../../problem-solving/testing-and-debugging/edge-cases.md), [Preconditions and postconditions](../../problem-solving/program-design/preconditions-and-postconditions.md).
