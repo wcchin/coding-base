@@ -118,6 +118,7 @@ Browse by domain and category.
 - [Recursive functions](topics/operations/recursion/recursive-functions.md)
 - [Base and recursive cases](topics/operations/recursion/base-and-recursive-cases.md)
 - [Call stack](topics/operations/recursion/call-stack.md)
+- [Structural recursion](topics/operations/recursion/structural-recursion.md)
 
 ## Problem-solving
 
@@ -145,8 +146,10 @@ Browse by domain and category.
 - [Linear search](topics/problem-solving/algorithms/linear-search.md)
 - [Binary search](topics/problem-solving/algorithms/binary-search.md)
 - [Divide and conquer](topics/problem-solving/algorithms/divide-and-conquer.md)
+- [Recursive backtracking](topics/problem-solving/algorithms/recursive-backtracking.md)
 - [Basic sorting](topics/problem-solving/algorithms/basic-sorting.md)
 - [Basic algorithm efficiency](topics/problem-solving/algorithms/basic-algorithm-efficiency.md)
+- [Loop invariants](topics/problem-solving/algorithms/loop-invariants.md)
 
 ### Testing and debugging
 
@@ -161,6 +164,7 @@ Browse by domain and category.
 
 - [Modular programming](topics/problem-solving/program-design/modular-programming.md)
 - [Abstraction barriers](topics/problem-solving/program-design/abstraction-barriers.md)
+- [Preconditions and postconditions](topics/problem-solving/program-design/preconditions-and-postconditions.md)
 - [Code readability](topics/problem-solving/program-design/code-readability.md)
 - [Documentation](topics/problem-solving/program-design/documentation.md)
 - [Program development process](topics/problem-solving/program-design/program-development-process.md)
