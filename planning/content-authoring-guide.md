@@ -10,6 +10,10 @@ The four domains are Foundations (how computation works), Representation (how in
 
 Course-specific lecture sequences, assessment materials and student data belong in private course repositories. CodingBase is broader than the CMS syllabus: prepare both core (P0) and supplementary benchmark (P1) readings; defer P2 enrichment until priorities are met. These priorities are internal scheduling labels, not difficulty labels or declarations that topics are compulsory or examinable. CS1010HS slides, videos and labs must independently and explicitly cover all CMS requirements. Do not substitute a CodingBase link for instruction.
 
+## Reference benchmarks (21 December 2026)
+
+Use the [NUS CS1010 course website](https://cs1010.org/) alongside the existing CS1010S benchmark, notably its [lecture sequence](https://cs1010.org/about-cs1010/lecture-schedule), [lab activities](https://cs1010.org/labs/) and [exercise volumes](https://cs1010.org/exercise-volumes/). Adapt conceptual depth rather than C-specific mechanics or exercise wording. Informal correctness reasoning, input/output contracts, index boundaries and recursive problem-solving deserve explicit treatment; do not require advanced proof or recursion techniques for all beginners. Use original Python examples. Maintain Predict–Modify–Create in reference pages and optionally ask learners to investigate and verify their predictions.
+
 ## 2. Inputs to each generation batch
 
 Before writing, read the current topic inventory, actual target page, this guide, [topic template](../templates/topic.md), [exercise authoring guide](exercise-authoring.md), and relevant existing prerequisite/related pages. For a course-prioritized batch, use the current private syllabus mapping as scheduling context without publishing private assessment or planning content.
