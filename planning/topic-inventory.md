@@ -118,6 +118,7 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Recursive functions
 - Base and recursive cases
 - Call stack
+- Structural recursion
 
 ## Problem-solving
 
@@ -145,8 +146,10 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Linear search
 - Binary search
 - Divide and conquer
+- Recursive backtracking
 - Basic sorting
 - Basic algorithm efficiency
+- Loop invariants
 
 ### Testing and debugging
 
@@ -161,6 +164,7 @@ The inventory includes planned and draft reference readings. Category pages are 
 
 - Modular programming
 - Abstraction barriers
+- Preconditions and postconditions
 - Code readability
 - Documentation
 - Program development process
