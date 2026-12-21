@@ -1,6 +1,6 @@
 # CodingBase
 
-A course-independent Jupyter Book 2 knowledge base for programming and computational problem-solving, initially supporting CS1010HS. 98 individual topic pages (planned and draft) organised into four domains.
+A course-independent Jupyter Book 2 knowledge base for programming and computational problem-solving, initially supporting CS1010HS. 102 individual topic pages (planned and draft) organised into four domains.
 
 ## Local preview
 
