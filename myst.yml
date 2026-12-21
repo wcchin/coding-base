@@ -113,6 +113,7 @@ project:
       - file: topics/operations/recursion/recursive-functions.md
       - file: topics/operations/recursion/base-and-recursive-cases.md
       - file: topics/operations/recursion/call-stack.md
+      - file: topics/operations/recursion/structural-recursion.md
   - file: topics/problem-solving/index.md
     children:
     - file: topics/problem-solving/problem-formulation/index.md
@@ -137,8 +138,10 @@ project:
       - file: topics/problem-solving/algorithms/linear-search.md
       - file: topics/problem-solving/algorithms/binary-search.md
       - file: topics/problem-solving/algorithms/divide-and-conquer.md
+      - file: topics/problem-solving/algorithms/recursive-backtracking.md
       - file: topics/problem-solving/algorithms/basic-sorting.md
       - file: topics/problem-solving/algorithms/basic-algorithm-efficiency.md
+      - file: topics/problem-solving/algorithms/loop-invariants.md
     - file: topics/problem-solving/testing-and-debugging/index.md
       children:
       - file: topics/problem-solving/testing-and-debugging/code-tracing.md
@@ -151,6 +154,7 @@ project:
       children:
       - file: topics/problem-solving/program-design/modular-programming.md
       - file: topics/problem-solving/program-design/abstraction-barriers.md
+      - file: topics/problem-solving/program-design/preconditions-and-postconditions.md
       - file: topics/problem-solving/program-design/code-readability.md
       - file: topics/problem-solving/program-design/documentation.md
       - file: topics/problem-solving/program-design/program-development-process.md
