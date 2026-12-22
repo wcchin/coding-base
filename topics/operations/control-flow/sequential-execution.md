@@ -1,37 +1,67 @@
 # Sequential execution
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Program execution](../../foundations/computing-fundamentals/program-execution.md)
 
 ## Overview
 
-TODO: Define the topic.
+Sequential execution means statements are executed in their prescribed order unless a control-flow construct changes the next step.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Order matters when later operations depend on earlier assignments.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Each statement reads the state available at execution time. The next statement sees updates made previously. Reordering independent statements may be harmless, but reordering dependent statements changes behavior. Function calls and branches can temporarily transfer control elsewhere; ordinary execution resumes according to their semantics.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+balance = 20
+balance = balance - 6
+balance = balance * 2
+print(balance)
+```
+
+Expected output:
+
+```text
+28
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Subtracting six before doubling yields 28. Doubling the original 20 before subtracting six yields 34. The same operations produce distinct results due to dependencies.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not treat assignment as a timeless equation or assume a variable is recomputed automatically.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Swap the two updates and predict the resulting balance.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=balance%20%3D%2020%0Abalance%20%3D%20balance%20*%202%0Abalance%20%3D%20balance%20-%206%0Aprint(balance)
+:width: 100%
+:title: Predict — Sequential execution
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Trace the current balance after each operation.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+34.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Assignment](../expressions-and-statements/assignment.md)
+- [Code tracing](../../problem-solving/testing-and-debugging/code-tracing.md)
+- [Conditional statements](conditional-statements.md)
