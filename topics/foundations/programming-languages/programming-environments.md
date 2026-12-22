@@ -1,37 +1,64 @@
 # Programming environments
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Python](python.md)
 
 ## Overview
 
-TODO: Define the topic.
+A programming environment combines tools for editing, executing and inspecting code.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+An editor alone can save your program, while an interpreter executes it. An integrated tool may provide both.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A script is a source file, often with a .py extension. A REPL evaluates statements interactively and can retain state between commands. A browser-based editor may execute code in a sandbox such as Pyodide. A terminal can launch a locally installed interpreter using python3 filename.py. In notebooks, execution order matters; restarting the kernel and running from the start verifies reproducibility.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+name = "CodingBase"
+print(name)
+```
+
+Expected output:
+
+```text
+CodingBase
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+In a fresh editor, run this snippet and inspect the output. A local script saved as hello.py can be run with python3 hello.py (if installed). Do not type shell commands into the Python prompt. The same code can run in a browser without a local installation.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not assume variables from an earlier interactive session exist in a newly started program. Save source separately from output.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Apply the concept
+
+Run the program, change the name and run again. Reset the environment and verify it still works.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=name%20%3D%20%22CodingBase%22%0Aprint(name)
+:width: 100%
+:title: Modify — Programming environments
+:::
+
+:::{admonition} Hint
+:class: dropdown
+The string literal is the input to the assignment.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Prints the new name after assignment. Resetting does not change the behavior of the complete script.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Program execution](../computing-fundamentals/program-execution.md)
+- [Debugging](../../problem-solving/testing-and-debugging/debugging.md)
