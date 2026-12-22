@@ -61,6 +61,32 @@ The program prints `3 2`. Assignment does not establish a permanent link between
 
 A trace table is a useful way to record the state of a program without assuming anything about its physical memory addresses. Later, [objects and references](objects-and-references.md) develops this mental model further for objects that can be modified.
 
+### Rebinding versus mutation
+
+Changing a name's binding is different from changing the object itself. An integer cannot be altered in place, whereas a list (a collection of items) can be modified.
+
+In the first example, the two names initially refer to the same integer. Assigning a different integer to `x` changes only its binding.
+
+```python
+x = 10
+y = x
+x = 20
+print(x, y)  # 20 10
+```
+
+In the second example, both names refer to the same list. The list's `append()` operation adds an item to that list without changing either binding.
+
+```python
+x = [10]
+y = x
+x.append(20)
+print(x, y)  # [10, 20] [10, 20]
+```
+
+![Two comparisons of name bindings before and after an operation. Rebinding x to 20 leaves y referring to 10. Mutating the shared list from [10] to [10, 20] leaves both x and y referring to that same list.](../../../assets/diagrams/rebinding-and-mutation.svg)
+
+Arrows represent logical name-to-object bindings, not physical memory addresses. For the first example, the binding changes; for the second, the shared object's contents change. A list is introduced here only to illustrate the contrast. We revisit these relationships in [mutability and immutability](mutability-and-immutability.md) and [copying and aliasing](copying-and-aliasing.md).
+
 ### Names and types
 
 Objects have types. A variable name is not restricted to one type: it can later be rebound to an object of another type. For clarity, however, it is generally helpful to give each name a consistent meaning within a program. A name like `temperature` should not suddenly represent a person's name.
@@ -120,6 +146,7 @@ A calculated result is not a spreadsheet formula that automatically updates when
 - **Using a name before it is defined:** attempting to read an unbound name raises `NameError`. Assign a value before using it.
 - **Treating differently capitalised names as identical:** `Fare` and `fare` are different names. Use consistent spelling and case.
 - **Assuming assignment means mathematical equality:** the statement `remaining = remaining - 3` updates a binding; it is not a claim that a number equals itself minus three.
+- **Confusing rebinding and mutation:** assigning a new object to one name does not change another name's binding; mutating a shared object can affect what both names observe.
 - **Expecting dependent results to update automatically:** if an input changes, explicitly recalculate any result that depends on it.
 
 ## Practice
