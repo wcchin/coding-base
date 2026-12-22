@@ -1,37 +1,67 @@
 # Return values
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Functions](functions.md)
 
 ## Overview
 
-TODO: Define the topic.
+A return statement ends the current function call and communicates a result to the caller.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A calculated result can be reused in another operation only if the program makes it available, rather than merely printing it.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+return expression evaluates the expression and returns its object to the caller. A bare return or falling off the end returns None. Statements after an executed return in the same call do not run. Printing is a side effect; it is not equivalent to returning a value. A caller may assign, combine or ignore a returned result.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+def double(n):
+    return 2 * n
+
+result = double(4)
+print(result + 1)
+```
+
+Expected output:
+
+```text
+9
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+double returns eight to the caller, which binds result to eight then adds one. A function containing only print(2*n) would display eight but return None; adding one to None fails.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not name a return variable outside a function and expect the name to become available in the caller. Use the returned object explicitly.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Apply the concept
+
+Change the function to return the result rather than print it, so the caller can add 1.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=def%20double(n)%3A%0A%20%20%20%20print(2%20*%20n)%0A%0Aresult%20%3D%20double(4)%0A%23%20print(result%20%2B%201)
+:width: 100%
+:title: Modify — Return values
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Replace print with return, then uncomment the final print.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+9.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Functions](functions.md)
+- [Preconditions and postconditions](../../problem-solving/program-design/preconditions-and-postconditions.md)
