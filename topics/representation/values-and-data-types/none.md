@@ -1,37 +1,70 @@
 # None
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md), [Variables](../variables-and-objects/variables.md).
 
 ## Overview
 
-TODO: Define the topic.
+None is a special Python object representing the absence of a meaningful value in a particular context. Its type is NoneType.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Some computations cannot produce a result, or a function may perform an action without returning a value for its caller to use.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Use the literal `None` for an explicitly absent value. Test identity using `value is None` or `value is not None`. None is distinct from zero, False and an empty string, even though all are falsey. A function that falls off the end or executes a bare return returns None. Many in-place methods, including list.append, also return None; they modify an object instead of returning a changed collection. Different interfaces may use different missing-value conventions, so document the chosen one.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+reading = None
+print(reading is None)
+reading = 0
+print(reading is None)
+print(bool(reading), bool(None))
+```
+
+Expected output:
+
+```text
+True
+False
+False False
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+For a rainfall observation, zero millimetres is a valid reading. None can represent missing data if the contract permits it. Checking `if not reading` would treat both zero and None alike; checking identity preserves the distinction. In a search interface, None may mean that no matching result was found.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+None is not the string "None", the integer 0, or an undefined name. Do not assume every falsey value represents missing data.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+What do the following two comparisons show?
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=value%20%3D%200%0Aprint(value%20is%20None)%0Aprint(None%20is%20None)
+:width: 100%
+:title: Predict — Apply the concept
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Identity with None distinguishes absence from zero.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+False and True.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Boolean values](boolean-values.md)
+- [Return values](../../operations/functions/return-values.md)
+- [Validation](../../problem-solving/programming-patterns/validation.md)
