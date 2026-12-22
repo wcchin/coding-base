@@ -15,13 +15,16 @@
 - [x] Batch 3: Weeks 8–11 — 32 target readings, 21 placeholders developed; 11 existing readings retained, including five already in Batches 1–2
 - [x] Read back all 32 target readings and two new SVGs; 21 worked examples matched expected output and 24 exercise starters parsed; randomized search/sort/extremum and numerical recursion tests passed (22 December 2026)
 - [ ] Review Batch 3 readings, rendered diagrams and browser-based practice (particularly virtual-file examples) before release
-- [ ] Batch 4: 15 topics outside the Batches 1–3 target sets; retain/review existing drafts and develop remaining placeholders in the frozen inventory
+- [x] Batch 4: all 15 remaining topics — 11 placeholders developed; four existing drafts retained with improved hints/self-checks
+- [x] Batch 4: 15/15 worked examples matched expected output; 13 exercise starters parsed; two original diagrams passed XML and read-back checks
+- [x] Final source inventory check: 102/102 topics developed, no topic placeholders, 102 entries in concept index/inventory/MyST topic navigation, all relative topic links and five linked SVG figures resolve (22 December 2026)
+- [ ] Final content quality review and technical release checks (JupyterBook build, deployed pages, mobile/light/dark rendering, interactive practice, hints and solutions)
 - [x] Add eight benchmark-related reference topics with draft readings: Sequences, Abstract data types, Matrices and multidimensional collections, Multiple representations, Higher-order functions, Sequence processing, Divide and conquer, Abstraction barriers
 - [ ] Review the eight new reference readings and validate worked examples and exercises
 - [x] Register four additional CS1010 benchmark topics (loop invariants, pre/postconditions, structural recursion, recursive backtracking); draft readings pending review
 - [x] Expand indexing and edge cases with boundary reasoning; draft readings pending review
 - [ ] Validate the six new/refined readings and review them before assigning them
-- [ ] Populate remaining topics
+- [x] Populate all 102 topics at draft-content level
 
 The 102-topic editorial scope and template are frozen for the first production batch; revise only for substantive issues. Visuals are used selectively as defined in guide v1.2. Licensing awaits author confirmation.
 
@@ -32,3 +35,7 @@ Batches 1 and 2 complete at draft-content level; 60 targeted readings (48 new dr
 ## Batch 3 (22 December 2026)
 
 Weeks 8–11: 32 targeted readings (21 new drafts, 11 existing readings retained). Five overlap with the initial 60, so 87 distinct topics are now covered by the three production batches. Two original diagrams illustrate binary-search interval narrowing and recursive call-stack unwinding; both SVG files passed XML validation and repository read-back. All 21 new worked examples matched expected output; 24 exercise starters parsed, including additional exercises for key concepts. Also checked linear/binary search, selection sort and maximum on 120 generated collection cases and numerical recursion on 100 inputs. All 32 target pages verified without placeholders; topic and figure paths checked. Instructor review, JupyterBook build, rendered diagram and actual practice editor tests remain outstanding. File examples use temporary reproducible fixtures; verify virtual file behavior in the practice environment. No changes to the 102-topic inventory, assessment or delivery sequence.
+
+## Batch 4 and initial content production milestone (22 December 2026)
+
+All 15 topics outside the previous production batches are now covered: 11 new drafts and four earlier readings refined with additional hints/self-checks. Two original SVG visuals explain binary place values and categorical bar charts. All 15 worked examples (including four retained readings) produced the expected results, 13 executable exercise starters passed parsing, and both SVG files passed XML validation. Read back all 102 topic files and confirmed no remaining planned-content placeholders; the 102-topic concept index, inventory and MyST navigation agree, and all internal topic references and five linked SVG figures resolve. This closes the frozen content-production scope, not the technical or editorial release gate. The approved pilot pages and guide v1.2 remain unchanged. Next: validate the deployed site and browser practice, then complete editorial review and prepare weekly CS1010HS delivery materials. Do not add new topics unless a substantive curriculum gap is established.
