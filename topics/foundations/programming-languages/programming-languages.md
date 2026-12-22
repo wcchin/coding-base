@@ -1,37 +1,61 @@
 # Programming languages
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Computation](../computational-thinking/computation.md)
 
 ## Overview
 
-TODO: Define the topic.
+A programming language is a system of notation with rules for expressing computations that a computer can execute through an implementation.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Different languages can implement the same algorithm, but vary in syntax, abstraction and execution environments.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Syntax specifies legal forms; semantics specifies their meaning. A language implementation translates or executes source code. High-level languages provide abstractions such as strings and collections; low-level notation exposes more machine details. Neither is universally better: choice depends on task, tools and audience.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+length = 5
+width = 3
+print(length * width)
+```
+
+Expected output:
+
+```text
+15
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+This Python program calculates a rectangle's area. In another language delimiters and declarations may differ, but multiplication and the intended output remain the same.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not confuse an algorithm with a language or a programming language with its editor.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Which part would change if the same area algorithm were written in a different language?
+
+:::{admonition} Hint
+:class: dropdown
+Separate the computational method from its syntax.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Syntax and implementation details may change, but the inputs, multiplication rule and output remain.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Python](python.md)
+- [Syntax and semantics](syntax-and-semantics.md)
+- [Program execution](../computing-fundamentals/program-execution.md)
