@@ -46,6 +46,16 @@ Do not forget the base case or reuse mutated state across branches without undoi
 - Modify: require A to appear before B and reject incompatible partial orders.
 - Create: enumerate all combinations of one item from each of three small categories. Test an empty category and an empty collection of categories.
 
+:::{admonition} Hint
+:class: dropdown
+For three distinct locations, each first choice has two possible second choices and one final choice. For constrained orders, do not choose B while A is still unchosen. For selecting one item per category, progress to the next category after each choice.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Three distinct locations have six visit orders. With A required before B, skip a candidate B while A is still in remaining; for A, B, C the valid orders are A-B-C, A-C-B and C-A-B. To enumerate combinations, use the number of categories processed as the recursive index. Return one empty combination when all categories have been processed; if a category contains no items, that branch produces no combinations. This distinguishes an empty collection of categories (one empty combination) from a collection containing an empty category (no combinations).
+:::
+
 ## Related topics
 
 [Structural recursion](../../operations/recursion/structural-recursion.md), [Basic algorithm efficiency](basic-algorithm-efficiency.md), [Preconditions and postconditions](../program-design/preconditions-and-postconditions.md).
