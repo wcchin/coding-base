@@ -1,37 +1,67 @@
 # Python
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Programming languages](programming-languages.md)
 
 ## Overview
 
-TODO: Define the topic.
+Python is a general-purpose high-level programming language. This reading introduces the few conventions needed to begin writing small Python 3 programs.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Python lets beginners express computations without managing machine memory allocation manually.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Python source is text. Statements run in an execution environment; indentation groups statements into blocks, and comments start with # outside strings. Names refer to objects, whose types determine supported operations. Python is case-sensitive. Built-ins such as print and len are available without importing modules.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+# Area of a rectangular garden
+length = 8
+width = 3
+print(length * width)
+```
+
+Expected output:
+
+```text
+24
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+The comment explains the purpose; assignments name the quantities; print displays the product. Values and output are distinct from the source text. Save scripts with a .py extension or run them in an interactive interpreter.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+A comment is not executed, and Python does not treat Length and length as the same name. Indentation is meaningful.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Apply the concept
+
+Calculate a garden's area for length 9 and width 4.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=length%20%3D%208%0Awidth%20%3D%203%0Aprint(length%20*%20width)
+:width: 100%
+:title: Modify — Python
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Change the two assigned values, not the product rule.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+36.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Variables](../../representation/variables-and-objects/variables.md)
+- [Programming environments](programming-environments.md)
+- [Syntax and semantics](syntax-and-semantics.md)
