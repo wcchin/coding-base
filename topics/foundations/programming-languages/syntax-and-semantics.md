@@ -1,37 +1,65 @@
 # Syntax and semantics
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Python](python.md)
 
 ## Overview
 
-TODO: Define the topic.
+Syntax describes the form of a valid program; semantics describes what it means when executed.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Distinguishing syntax problems from incorrect logic helps you debug without changing code at random.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+A syntactically valid assignment has a target and expression. Expressions have values; statements perform actions. Keywords such as if and for have special roles. Identifiers name objects and must follow language rules; Python permits Unicode identifiers, though descriptive lowercase ASCII names are a practical convention. Syntax errors prevent normal execution of that code. Valid syntax can still cause a runtime error or an incorrect result.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+distance = 8
+rate = 2
+print(distance * rate)
+```
+
+Expected output:
+
+```text
+16
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+If the intended cost is distance times rate, multiplication is correct. Replacing * with + produces legal Python but a different result. Missing a closing parenthesis is instead a syntax error.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not equate a successfully executed program with a correct program. Test against the intended meaning.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Would print(distance + rate) be valid syntax with the supplied variables? Would it fulfil the cost requirement?
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=distance%20%3D%208%0Arate%20%3D%202%0Aprint(distance%20%2B%20rate)
+:width: 100%
+:title: Predict — Syntax and semantics
+:::
+
+:::{admonition} Hint
+:class: dropdown
+The expression is legal; compare its result with the required operation.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+It prints 10, but the required cost is 16.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Programming errors](../../problem-solving/testing-and-debugging/programming-errors.md)
+- [Code tracing](../../problem-solving/testing-and-debugging/code-tracing.md)
