@@ -1,37 +1,65 @@
 # Computation
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** None.
 
 ## Overview
 
-TODO: Define the topic.
+Computation transforms information by applying well-defined operations. A computer can execute those operations automatically, but the instructions and their representation determine the result.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A travel budget, map coordinate transformation and text search look different, yet each involves applying rules to inputs.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Separate information from the process applied to it. A computation has a state (the information currently available), operations that change or inspect state, and possibly a result. It may be performed manually or by a machine. A computation does not have to be numerical: comparing labels or forming a sentence also qualifies.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+distance = 6
+fare = 2 * distance
+print(fare)
+```
+
+Expected output:
+
+```text
+12
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+The rule takes a distance in kilometres and a cost of 2 per kilometre. Six kilometres produces twelve dollars. Changing the input changes the result, not the rule.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+A computer does not infer the intended meaning of a rule; it follows the specified operations.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+If distance becomes 9, what changes? What remains the same?
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=distance%20%3D%209%0Aprint(2%20*%20distance)
+:width: 100%
+:title: Predict — Computation
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Distinguish the input from the multiplication rule.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+18; the rule remains multiplication by two.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Computational thinking](computational-thinking.md)
+- [Input–process–output model](../computing-fundamentals/input-process-output-model.md)
