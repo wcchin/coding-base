@@ -1,37 +1,62 @@
 # Program development process
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Problem definition](../problem-formulation/problem-definition.md), [Pseudocode](../../foundations/computational-thinking/pseudocode.md)
 
 ## Overview
 
-TODO: Define the topic.
+Program development is a cycle of understanding, designing, implementing, testing, debugging and refining a solution.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Starting with a clear plan makes it easier to locate mistakes when results differ from expectations.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Begin with requirements; choose representations and a simple algorithm; write a small working implementation; test normal, boundary and invalid situations consistent with the contract; diagnose mismatches before refining. Testing may reveal an unclear requirement and send you back to the problem definition. Document decisions rather than blindly changing code.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+hours = 2
+minutes = 15
+total = hours * 60 + minutes
+print(total)
+```
+
+Expected output:
+
+```text
+135
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+For durations in whole hours plus 0–59 minutes, specify total minutes as the output; choose multiplication and addition; test 2h15m = 135 and 0h0m = 0. If a test fails, trace the calculation before deciding what to change.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not leave testing until the end or treat code that runs as finished.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Apply the concept
+
+Plan, implement and test a conversion of seconds to whole minutes and remaining seconds.
+
+:::{admonition} Hint
+:class: dropdown
+Use quotient and remainder; specify a non-negative whole-second input.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+For 125 seconds the expected result is 2 minutes and 5 seconds; zero yields 0 and 0.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Debugging](../testing-and-debugging/debugging.md)
+- [Test cases](../testing-and-debugging/test-cases.md)
+- [Code readability](code-readability.md)
