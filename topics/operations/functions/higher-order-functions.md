@@ -39,6 +39,11 @@ Pass `double`, not `double()`, when a function is expected. An iterator can be e
 
 Predict the two output lists. Modify the predicate to retain odd values. Create a function that accepts a transformation and applies it to every item using a loop.
 
+:::{admonition} Hint
+:class: dropdown
+Pass the function object rather than calling it. The predicate should return a truthy result for items you want to retain.
+:::
+
 :::{admonition} Solution / self-check
 :class: dropdown
 Self-check: `[2, 4, 6, 8]` and `[2, 4]`; predicate `x % 2 != 0`; call the supplied function with each item.
