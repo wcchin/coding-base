@@ -1,37 +1,68 @@
 # Membership
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Strings](../../representation/values-and-data-types/strings.md)
 
 ## Overview
 
-TODO: Define the topic.
+Membership tests whether a value occurs in a collection or a substring occurs in a string.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Membership is useful when checking whether text contains a marker or a category appears in available data.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+The expression value in collection returns a Boolean. not in tests absence. For strings, in checks for a contiguous substring, with case-sensitive matching. For lists, it checks whether an element compares equal to the target; for dictionaries it checks keys by default. Membership does not return an index or count.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+label = "North Park"
+print("Park" in label)
+print("park" in label)
+print("East" not in label)
+```
+
+Expected output:
+
+```text
+True
+False
+True
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+If a label contains Park, the first check is True. The same letters in lowercase are different. Searching for an empty substring returns True for any string, including an empty string.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not confuse membership with equality: a substring can occur within a much longer string.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Predict the three membership results.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=text%20%3D%20%22rainfall%22%0Aprint(%22rain%22%20in%20text)%0Aprint(%22rnf%22%20in%20text)%0Aprint(%22%22%20in%20text)
+:width: 100%
+:title: Predict — Membership
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Substrings must be contiguous.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+True, False, True.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Boolean values](../../representation/values-and-data-types/boolean-values.md)
+- [Conditional statements](../control-flow/conditional-statements.md)
