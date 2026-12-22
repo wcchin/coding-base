@@ -1,37 +1,69 @@
 # String manipulation
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Strings](../../representation/values-and-data-types/strings.md), [Slicing](slicing.md)
 
 ## Overview
 
-TODO: Define the topic.
+String operations transform, inspect and combine text without changing the original string object.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Cleaning labels before comparison helps avoid mismatches due to case or unwanted spaces.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Methods such as strip, lower, upper, replace and split return results; strings are immutable. strip removes leading and trailing whitespace by default, not internal spaces; replace substitutes matching substrings; split without an argument separates runs of whitespace. Combining text with + concatenates strings.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+raw = "  North Park  "
+clean = raw.strip().lower()
+print(clean)
+print(raw == clean)
+print(clean.replace(" ", "_"))
+```
+
+Expected output:
+
+```text
+north park
+False
+north_park
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+Store the transformed result in a new name or rebind the original name. To build an identifier, replace internal spaces explicitly after stripping the ends.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Calling raw.strip() alone does not modify raw. Do not strip a meaningful identifier without checking its intended format.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Apply the concept
+
+Clean "  Central Library  " and convert it to "central_library".
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=raw%20%3D%20%22%20%20Central%20Library%20%20%22%0Aprint(raw.strip().lower())
+:width: 100%
+:title: Modify — String manipulation
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Add replace with a space and underscore.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+central_library.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Type conversion](../../representation/values-and-data-types/type-conversion.md)
+- [Indexing](indexing.md)
