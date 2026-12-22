@@ -1,6 +1,6 @@
 # CodingBase Content Authoring Guide
 
-Version 1.2 — working editorial standard, 22 December 2026. Review after the first two complete pilot pages.
+Version 1.2 — instructor-approved editorial standard, frozen 22 December 2026. Technical verification of the pilot pages remains pending.
 
 ## 1. Purpose and audience
 
@@ -85,7 +85,7 @@ Use the [Predict–Modify–Create exercise authoring guide](exercise-authoring.
 
 Keep the explanation-first topic structure and direct worked examples as the standard for reference readings. Consider Socratic inquiry only within practice activities, where it helps learners reason independently. Practice is optional for topics that do not benefit from exercises.
 
-Use one or a short sequence of purposeful questions to elicit predictions, reasoning, assumptions, counterexamples, alternative approaches or generalisation. For example, ask learners what a program will output, why, which assumption determines the result, and whether a small change would alter it. Invite learners to investigate or run code after reasoning, then check their understanding with an optional hint and a concise explanation. Do not turn all exercises into dialogues or force questioning where a direct task is clearer. Retain Predict–Modify–Create as the main practice framework; inquiry complements it rather than replacing it. Test this on the two pilot pages before scaling.
+Use one or a short sequence of purposeful questions to elicit predictions, reasoning, assumptions, counterexamples, alternative approaches or generalisation. For example, ask learners what a program will output, why, which assumption determines the result, and whether a small change would alter it. Invite learners to investigate or run code after reasoning, then check their understanding with an optional hint and a concise explanation. Do not turn all exercises into dialogues or force questioning where a direct task is clearer. Retain Predict–Modify–Create as the main practice framework; inquiry complements it rather than replacing it. The instructor approved this practice approach on the two pilot pages on 22 December 2026. Verify technical behavior in the rendered book before scaling publication.
 
 ## 6. Editorial and technical quality gates
 
@@ -114,4 +114,4 @@ Use status labels honestly: **planned** = scope/placeholder; **draft** = written
 4. **Assistant:** incorporate accepted feedback into the guide and template, record the approved pilot standard, then author small batches in prerequisite/teaching-priority order. Reuse content rather than duplicate it in slides.
 5. **Instructor and assistant:** check one representative page per new topic type and resolve flagged issues. Review the coverage matrix for each planned course week. Publish verified changes in small, traceable commits; keep draft status visible until acceptance.
 
-**Stopping rule:** once the first two pilot pages meet the quality gates and the instructor confirms their style/depth, freeze this editorial baseline for the next batch. Do not redesign the hierarchy, toolchain or teaching framework merely to improve an already usable draft. Change the guide only to resolve recurring substantive problems; keep optional enhancements in the backlog.
+**Editorial approval (22 December 2026):** The instructor approved the Variables and For loops pilot content, topic template, exercise and hint format. Retain the explanation-first style, optional Socratic inquiry within Predict–Modify–Create practice, separate hints/self-checks and selective visual explanations. This editorial baseline is frozen for the next batch. Complete remaining build/browser checks before scaling publication; the pilot pages are editorially accepted but not yet marked fully reviewed. Do not redesign the hierarchy, toolchain or teaching framework merely to improve an already usable draft. Change the guide only to resolve recurring substantive problems; keep optional enhancements in the backlog.
