@@ -44,6 +44,11 @@ Accessing `p[0]` directly in client code breaks the barrier. Naming an accessor 
 
 Predict the output. Modify all three interface functions to use dictionaries. Create a client function for moving a point that uses the constructor and accessors only.
 
+:::{admonition} Hint
+:class: dropdown
+The client should call only the public constructor and accessors. Change the representation inside those operations, not the client.
+:::
+
 :::{admonition} Solution / self-check
 :class: dropdown
 Self-check: `3 4`; return `{'x': x, 'y': y}`, read keys in accessors; call `make_point(get_x(p) + dx, get_y(p) + dy)`.
