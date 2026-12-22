@@ -1,6 +1,6 @@
 # CodingBase Content Authoring Guide
 
-Version 1.1 — working editorial standard, 20 December 2026. Review after the first two complete pilot pages.
+Version 1.2 — working editorial standard, 22 December 2026. Review after the first two complete pilot pages.
 
 ## 1. Purpose and audience
 
@@ -49,6 +49,25 @@ Keep readings focused: typically 500–900 words plus code for a substantial pro
 - Introduce one new idea at a time; avoid comprehensions, advanced library calls or clever shortcuts when a beginner's loop or function teaches the intended concept better. Advanced alternatives can be clearly separated.
 - Treat testing and debugging as recurring practices. Include normal, boundary and invalid-input cases where relevant; explicitly state preconditions and error behavior.
 
+### Visual explanations (where applicable)
+
+Use purposeful diagrams, graphs and visual traces when they clarify a mental model that is harder to understand from prose or code alone. They are not required on every topic. The existing text, runnable examples and practice remain the primary teaching materials.
+
+| Concept | Useful visual form |
+|---|---|
+| Variables, references, mutation, aliasing | Name-to-object diagrams; before/after states |
+| Control flow | Branching or execution-flow diagrams, or trace tables |
+| Functions and recursion | Call frames, call trees, and state transitions |
+| Collections and data representation | Indexed arrays, nested structures, tables or record diagrams |
+| Searching, sorting and algorithms | Step-by-step state diagrams and comparisons; plots for quantitative growth |
+| Problem formulation and design | Input–process–output and decomposition diagrams |
+
+Choose the simplest form that makes the relationship clear. Use original SVG assets for precise conceptual illustrations (stored under assets/diagrams/ and embedded by relative Markdown image links); use a trace table if it is clearer, and Mermaid only where it offers a meaningful advantage and renders reliably. Use static illustrations before considering interactive animation. Avoid decorative illustrations and introducing tools merely to visualise an uncomplicated concept.
+
+Show only relevant state; explain what arrows, labels and colours mean. Align comparable states, use consistent visual encodings, and distinguish names from objects, reassignment from mutation, and logical references from physical addresses. Every visual must correspond to the exact code or explanation, have meaningful alternative text, work in light and dark themes, remain legible on a phone, and be checked in the rendered book. Do not rely on colour alone.
+
+The Variables editorial pilot demonstrates name binding versus object mutation. Preserve the four-domain inventory and avoid duplication; link to deeper readings where appropriate.
+
 ## 5. Python examples and practice
 
 Use self-contained Python 3 examples that run as displayed. Prefer standard library and built-ins; avoid installations, network dependencies, machine-specific paths and non-determinism. Label intentionally erroneous or incomplete examples so they are not mistaken for runnable solutions. Use descriptive snake_case names and consistent indentation, no unnecessary boilerplate, and verify outputs against the explanation. Separate input, printed output and return values. If an example uses files, provide a tiny reproducible fixture and describe file handling.
@@ -81,6 +100,7 @@ Before a page is proposed for review:
 - [ ] MyST syntax builds successfully; interactive examples are tested where present.
 - [ ] No unlicensed copied content, student/private materials, invented facts, or unresolved TODO in the assigned reading.
 - [ ] Review language, accessibility, visual clarity and mobile layout where relevant.
+- [ ] Where visuals are used, confirm they accurately match code states, arrows and labels are unambiguous, assets resolve, and the rendered figure remains legible in both themes and on mobile.
 
 Use author-created examples and cite external material when actually relied on. The content licence awaits author confirmation; do not assume a licence or copy proprietary examples.
 
