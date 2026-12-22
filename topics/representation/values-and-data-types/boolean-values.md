@@ -1,37 +1,69 @@
 # Boolean values
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md)
 
 ## Overview
 
-TODO: Define the topic.
+Boolean values represent truth with the two literals True and False.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+They let programs represent whether a condition holds and make decisions accordingly.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Comparisons produce bool results. Boolean operations combine or negate these results. Conditions also use truth-value testing: zero, empty strings and empty collections are falsey; most other objects are truthy. The string "False" is non-empty, so bool("False") is True. For clarity beginners can start with explicit comparisons.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+print(3 < 5)
+print(bool(0))
+print(bool("False"))
+print(bool(""))
+```
+
+Expected output:
+
+```text
+True
+False
+True
+False
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+A rainfall reading of zero is falsey but is still a valid measurement. Do not use truthiness to mean data are absent if zero is valid; decide an explicit missing-data representation.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Capitalisation matters: True and False are Boolean literals; quoted text is not a Boolean.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Predict whether each string is truthy.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=print(bool(%220%22))%0Aprint(bool(%22%22))
+:width: 100%
+:title: Predict — Boolean values
+:::
+
+:::{admonition} Hint
+:class: dropdown
+A non-empty string is true regardless of its spelling.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+True and False.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Comparison operations](../../operations/expressions-and-statements/comparison-operations.md)
+- [Logical operations](../../operations/expressions-and-statements/logical-operations.md)
