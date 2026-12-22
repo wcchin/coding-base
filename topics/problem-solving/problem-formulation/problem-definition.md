@@ -1,37 +1,61 @@
 # Problem definition
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Computational thinking](../../foundations/computational-thinking/computational-thinking.md)
 
 ## Overview
 
-TODO: Define the topic.
+A problem definition states what needs to be solved, why, and how we will recognise a satisfactory result.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+Without a clear definition, a programmer may solve a related problem rather than the intended one.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Frame the problem in terms of purpose, inputs, output, assumptions and success criteria. For a travel estimate, clarify whether waiting time is included, units of time, and whether missing data are permitted. Identify what lies outside scope. Define the task before choosing an implementation.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+walking = 8
+bus = 20
+waiting = 5
+print(walking + bus + waiting)
+```
+
+Expected output:
+
+```text
+33
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+A defined task might be 'compute total journey duration in minutes including one walking, one waiting and one bus segment'. The example returns 33. A different definition excluding waiting would return 28.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+A solution technique is not a problem definition. Avoid using vague terms like 'best route' without a measurable criterion.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Apply the concept
+
+Define the problem of calculating a person's weekly travel spending from daily amounts. What assumptions matter?
+
+:::{admonition} Hint
+:class: dropdown
+Think about currency, missing days and which expenses are included.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Specify seven daily non-negative amounts in the same currency; return their sum; decide how to handle missing days.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Inputs and outputs](inputs-and-outputs.md)
+- [Requirements and constraints](requirements-and-constraints.md)
