@@ -1,37 +1,64 @@
 # Problem decomposition
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Problem definition](problem-definition.md)
 
 ## Overview
 
-TODO: Define the topic.
+Problem decomposition divides a problem into smaller related tasks whose solutions combine into the overall result.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+An expenditure summary becomes easier to implement if costs are calculated separately from reporting.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Start with the required result and ask what sub-results are needed. Define their contracts and dependencies; solve each at an appropriate granularity and compose them. A top-down plan identifies subtasks before implementing details. The same component may be reusable in another problem.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+def trip_cost(distance, rate):
+    return distance * rate
+
+def day_cost(first, second, rate):
+    return trip_cost(first, rate) + trip_cost(second, rate)
+
+print(day_cost(5, 7, 2))
+```
+
+Expected output:
+
+```text
+24
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+The overall requirement is the total of two trip costs. The smaller rule handles one trip and is reused. A separate display operation reports the result. Test each subproblem before combining.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not split a problem solely by line count. Components should correspond to meaningful responsibilities with clear inputs and outputs.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Apply the concept
+
+Decompose a weekly household spending summary into subtasks for food, transport and other expenses.
+
+:::{admonition} Hint
+:class: dropdown
+Consider collecting, validating, computing subtotals and aggregating.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Identify sources of costs, compute each category subtotal, sum subtotals, report and verify.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Modular programming](../program-design/modular-programming.md)
+- [Abstraction and decomposition](../../foundations/computational-thinking/abstraction-and-decomposition.md)
