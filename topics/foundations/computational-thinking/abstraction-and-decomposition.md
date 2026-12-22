@@ -1,37 +1,62 @@
 # Abstraction and decomposition
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Computational thinking](computational-thinking.md)
 
 ## Overview
 
-TODO: Define the topic.
+Abstraction keeps relevant details while hiding irrelevant ones; decomposition breaks a complex task into manageable parts.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A journey model needs times and costs but may not need vehicle colour. Estimating its cost can be split into subproblems.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Abstraction selects features appropriate to a purpose, and may hide implementation details behind a stable interface. Decomposition defines smaller responsibilities and how their outputs combine. These are related but distinct: choosing distance and rate is abstraction; splitting fare calculation and reporting is decomposition. Revisit choices if essential information was omitted.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+def journey_cost(distance, rate, fixed_fee):
+    return distance * rate + fixed_fee
+
+print(journey_cost(7, 2, 3))
+```
+
+Expected output:
+
+```text
+17
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+The function abstracts travel pricing into a few inputs. A larger program could separate distance estimation, fare calculation and display. Different users of the pricing rule do not need to know its internals.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not remove an essential detail in the name of abstraction. Too many tiny components can obscure a simple computation.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Apply the concept
+
+Model a monthly travel budget: identify relevant attributes, then divide the solution into subtasks.
+
+:::{admonition} Hint
+:class: dropdown
+Think about daily cost, number of travel days and aggregation.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Choose cost per day and travel-day count; obtain/validate inputs, compute product, report total.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Problem decomposition](../../problem-solving/problem-formulation/problem-decomposition.md)
+- [Abstraction barriers](../../problem-solving/program-design/abstraction-barriers.md)
+- [Modular programming](../../problem-solving/program-design/modular-programming.md)
