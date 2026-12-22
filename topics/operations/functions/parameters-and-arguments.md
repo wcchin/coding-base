@@ -1,37 +1,69 @@
 # Parameters and arguments
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Functions](functions.md), [Variables](../../representation/variables-and-objects/variables.md)
 
 ## Overview
 
-TODO: Define the topic.
+Parameters are names defined by a function's interface; arguments are the values supplied when calling it.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A reusable fare function needs values for distance and rate, instead of depending on one fixed calculation.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+When a call executes, Python evaluates arguments and binds parameters to the corresponding objects. Positional arguments bind in order; keyword arguments name a parameter. A parameter can have a default value. Parameter bindings are local to the call; reassigning a parameter does not rebind the caller's name. Mutating a shared mutable object can be observed by the caller.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+def fare(distance, rate=2):
+    return distance * rate
+
+print(fare(5))
+print(fare(5, rate=3))
+```
+
+Expected output:
+
+```text
+10
+15
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+The first call binds distance to 5 and uses the default rate 2. The second supplies a keyword rate of 3. Default values are evaluated at definition time, so avoid mutable defaults unless sharing is intentional.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Passing arguments in the wrong order can produce incorrect results. A call with too few required arguments raises TypeError.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Explain why changing a numerical parameter does not change the caller's variable.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=def%20increase(n)%3A%0A%20%20%20%20n%20%3D%20n%20%2B%201%0A%20%20%20%20return%20n%0A%0Avalue%20%3D%204%0Aprint(increase(value)%2C%20value)
+:width: 100%
+:title: Predict — Parameters and arguments
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Track the local parameter and caller name separately.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+5 4.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Variable scope](variable-scope.md)
+- [Objects and references](../../representation/variables-and-objects/objects-and-references.md)
+- [Mutability and immutability](../../representation/variables-and-objects/mutability-and-immutability.md)
