@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
+<title id="title">Rebinding versus mutation in Python</title>
+<desc id="desc">Before rebinding x and y point to integer 10; after x equals 20, x points to 20 and y to 10. Before mutation both point to a list containing 10; after appending 20 both still point to the same list, now containing 10 and 20.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#334155"/></marker><marker id="changed" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#087f74"/></marker></defs>
+<rect x="1" y="1" width="598" height="458" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<g font-family="system-ui, sans-serif" fill="#172235">
+<text x="20" y="30" font-size="20" font-weight="700">Rebinding: x = 20</text>
+<text x="20" y="54" font-size="15">One name points to a different object.</text>
+<text x="20" y="83" font-size="15" font-weight="600">Before</text><text x="320" y="83" font-size="15" font-weight="600">After</text>
+<g stroke="#66758a" stroke-width="1.4" fill="#e2e8f0"><rect x="20" y="100" width="52" height="34" rx="6"/><rect x="20" y="148" width="52" height="34" rx="6"/><rect x="320" y="100" width="52" height="34" rx="6"/><rect x="320" y="148" width="52" height="34" rx="6"/></g>
+<g font-size="16" text-anchor="middle"><text x="46" y="122">x</text><text x="46" y="170">y</text><text x="346" y="122">x</text><text x="346" y="170">y</text></g>
+<rect x="186" y="124" width="77" height="36" rx="14" fill="#fff" stroke="#66758a"/>
+<rect x="486" y="100" width="77" height="34" rx="14" fill="#d9f5ef" stroke="#087f74" stroke-width="1.8"/><rect x="486" y="148" width="77" height="34" rx="14" fill="#fff" stroke="#66758a"/>
+<g font-size="16" text-anchor="middle"><text x="224.5" y="147">10</text><text x="524.5" y="122">20</text><text x="524.5" y="170">10</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none" marker-end="url(#arrow)"><path d="M72 117L184 137"/><path d="M72 165L184 147"/><path d="M372 165H484"/></g>
+<path d="M372 117H484" fill="none" stroke="#087f74" stroke-width="2.5" marker-end="url(#changed)"/>
+<text x="320" y="202" font-size="14" fill="#087f74" font-weight="600">Only x's binding changes.</text>
+<path d="M20 220H580" stroke="#cbd5e1"/>
+<text x="20" y="250" font-size="20" font-weight="700">Mutation: x.append(20)</text>
+<text x="20" y="274" font-size="15">Both names still point to the same list.</text>
+<text x="20" y="302" font-size="15" font-weight="600">Before</text><text x="320" y="302" font-size="15" font-weight="600">After</text>
+<g stroke="#66758a" stroke-width="1.4" fill="#e2e8f0"><rect x="20" y="318" width="52" height="34" rx="6"/><rect x="20" y="366" width="52" height="34" rx="6"/><rect x="320" y="318" width="52" height="34" rx="6"/><rect x="320" y="366" width="52" height="34" rx="6"/></g>
+<g font-size="16" text-anchor="middle"><text x="46" y="340">x</text><text x="46" y="388">y</text><text x="346" y="340">x</text><text x="346" y="388">y</text></g>
+<rect x="176" y="341" width="96" height="36" rx="10" fill="#fff" stroke="#66758a"/><rect x="476" y="341" width="106" height="36" rx="10" fill="#d9f5ef" stroke="#087f74" stroke-width="1.8"/>
+<g font-size="16" text-anchor="middle"><text x="224" y="364">[10]</text><text x="529" y="364">[10, 20]</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none" marker-end="url(#arrow)"><path d="M72 335L174 354"/><path d="M72 383L174 364"/><path d="M372 335L474 354"/><path d="M372 383L474 364"/></g>
+<text x="320" y="423" font-size="14" fill="#087f74" font-weight="600">The list's contents change.</text>
+<text x="20" y="447" font-size="12" fill="#475569">Arrows denote name-to-object bindings, not memory addresses.</text>
+</g></svg>
