@@ -1,37 +1,67 @@
 # Operator precedence
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Arithmetic operations](arithmetic-operations.md)
 
 ## Overview
 
-TODO: Define the topic.
+Operator precedence determines which operations bind more tightly in an expression; parentheses make grouping explicit.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+An otherwise correct formula can produce a wrong result if its grouping is unintended.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Parentheses determine explicit grouping; exponentiation binds before multiplication, division and remainder in common arithmetic expressions; multiplication and division bind before addition and subtraction. Operators at the same arithmetic level generally associate left to right, but exponentiation associates right to left. Unary minus and exponentiation interact: -2**2 means -(2**2).
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+print(2 + 3 * 4)
+print((2 + 3) * 4)
+print(2 ** 3 ** 2)
+```
+
+Expected output:
+
+```text
+14
+20
+512
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+For a mean of two values, (8 + 12) / 2 gives 10. Without parentheses 8 + 12 / 2 gives 14 because division occurs before addition.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not rely on memory for complex formulas: parentheses can document intended grouping.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Predict both results and correct the first formula to compute a mean.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=print(8%20%2B%2012%20%2F%202)%0Aprint((8%20%2B%2012)%20%2F%202)
+:width: 100%
+:title: Predict — Operator precedence
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Division binds more strongly than addition.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+14.0 and 10.0; parenthesize the sum.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Expressions and statements](expressions-and-statements.md)
+- [Logical operations](logical-operations.md)
