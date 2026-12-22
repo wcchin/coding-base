@@ -1,6 +1,6 @@
 # Variables
 
-*Status: draft — editorial pilot, pending instructor review.*
+*Status: draft — editorial content approved by instructor (22 December 2026); final technical checks pending.*
 
 **Prerequisites:** [Values and literals](../values-and-data-types/values-and-literals.md).
 
