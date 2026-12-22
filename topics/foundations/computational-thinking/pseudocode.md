@@ -1,37 +1,66 @@
 # Pseudocode
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Algorithms](algorithms.md)
 
 ## Overview
 
-TODO: Define the topic.
+Pseudocode expresses an algorithm using readable, structured notation without committing to a programming language.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+It is useful when planning a solution with someone who has not learned the same programming syntax.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Write one clear operation per line. Use explicit input/output, indentation, meaningful names and unambiguous conditions. Pseudocode does not have a universal syntax; the important requirement is that another reader can follow the logic. For example:
+
+```text
+READ distance_km
+SET cost TO 2 * distance_km
+DISPLAY cost
+```
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+distance_km = 7
+cost = 2 * distance_km
+print(cost)
+```
+
+Expected output:
+
+```text
+14
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+This Python program implements the pseudocode with a fixed input for demonstration. If the requirement changes to a base charge of 3, insert that term in the calculation before translating it.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Avoid vague steps such as 'calculate the answer'. State what is calculated. Do not try to run pseudocode as Python.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Create — Apply the concept
+
+Write pseudocode to calculate the remaining balance after paying two expenses. Test with a balance of 20 and expenses of 6 and 4.
+
+:::{admonition} Hint
+:class: dropdown
+Identify the inputs, operation and output.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+Read balance and both expenses, subtract both from balance, display the remainder (10).
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Input–process–output model](../computing-fundamentals/input-process-output-model.md)
+- [Program development process](../../problem-solving/program-design/program-development-process.md)
