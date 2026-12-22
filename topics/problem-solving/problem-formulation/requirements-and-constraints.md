@@ -1,37 +1,61 @@
 # Requirements and constraints
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Problem definition](problem-definition.md)
 
 ## Overview
 
-TODO: Define the topic.
+Requirements describe what a solution must accomplish; constraints limit valid inputs or permissible solutions.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A transport calculator may need exact whole-trip counts and non-negative fares rather than unrestricted real numbers.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Separate required behaviour from assumptions and implementation limits. A precondition restricts allowable inputs; an output requirement says what must result. Some constraints concern resources or precision. State how invalid data are handled: rejection, correction or another explicitly defined result.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+passengers = 14
+capacity = 4
+vehicles = (passengers + capacity - 1) // capacity
+print(vehicles)
+```
+
+Expected output:
+
+```text
+4
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+For a non-negative integer passenger count and positive integer capacity, the rule computes the smallest number of vehicles that can carry everyone. Zero passengers needs zero vehicles. Capacity zero is invalid.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+Do not silently add assumptions to a requirement. 'At most 4 passengers' means capacity is an upper bound, not that every vehicle must be full.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+For 12 passengers and capacity 4, should three or four vehicles be required? What about 0 passengers?
+
+:::{admonition} Hint
+:class: dropdown
+Think about exact multiples and empty demand.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+3 and 0 respectively.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Preconditions and postconditions](../program-design/preconditions-and-postconditions.md)
+- [Edge cases](../testing-and-debugging/edge-cases.md)
