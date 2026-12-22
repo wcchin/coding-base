@@ -36,6 +36,11 @@ Converting a list of pairs with repeated keys to a dictionary discards earlier v
 
 Predict the lookup output. Modify the example to include a duplicate name and inspect the result. Create a representation that preserves several observations per station.
 
+:::{admonition} Hint
+:class: dropdown
+Check whether dictionary keys are unique, and think about which collection can retain several values for the same key.
+:::
+
 :::{admonition} Solution / self-check
 :class: dropdown
 Self-check: 18; the last value for a duplicate key remains; map station IDs to lists of observations.
