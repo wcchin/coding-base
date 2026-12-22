@@ -14,7 +14,7 @@ TODO: Explain its purpose and relevance.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+TODO: Explain underlying principles and mental models. Where a visual clarifies a relationship or state change, include an original labelled diagram, graph or trace table with meaningful alt text for images; follow the visual explanation standards in the Content Authoring Guide.
 
 ## Implementation
 
