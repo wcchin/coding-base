@@ -1,37 +1,64 @@
 # Expressions and statements
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Variables](../../representation/variables-and-objects/variables.md), [Values and literals](../../representation/values-and-data-types/values-and-literals.md)
 
 ## Overview
 
-TODO: Define the topic.
+An expression produces a value; a statement performs a language-level action. Understanding the distinction clarifies how programs execute.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A fare calculation can be evaluated by itself or included in an assignment or function call.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+Literals, names, operator combinations and function calls can form expressions. An assignment statement evaluates an expression and binds the result. A standalone expression statement can call a function for its effects. An if statement controls which statements execute. Not every statement is an expression.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+fare = 3 * 2
+print(fare + 1)
+```
+
+Expected output:
+
+```text
+7
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+3 * 2 yields 6; the assignment binds fare to 6. fare + 1 yields 7 and print displays it. The expression does not rebind fare.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+An expression evaluated alone in a script need not display its result. print explicitly displays a value.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Predict — Apply the concept
+
+Which expression is evaluated before assignment, and what is printed?
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=x%20%3D%204%20%2B%205%0Ax%20%2B%202%0Aprint(x)
+:width: 100%
+:title: Predict — Expressions and statements
+:::
+
+:::{admonition} Hint
+:class: dropdown
+The unassigned expression does not change x.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+9.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Assignment](assignment.md)
+- [Arithmetic operations](arithmetic-operations.md)
