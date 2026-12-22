@@ -2,7 +2,7 @@
 
 *Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** [Strings](../../representation/values-and-data-types/strings.md), [Lists](../../representation/collections/lists.md)
+**Prerequisites:** [Strings](../../representation/values-and-data-types/strings.md). The list and loop examples are optional extensions for readers familiar with [Lists](../../representation/collections/lists.md) and [For loops](../control-flow/for-loops.md).
 
 ## Overview
 
@@ -18,6 +18,20 @@ For a sequence of length n, non-negative indices run from 0 to n - 1. Negative i
 
 ## Implementation
 
+Start with a string:
+
+```python
+code = "SG2027"
+print(code[0])  # S
+print(code[-1])  # 7
+```
+
+| Position | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Character | S | G | 2 | 0 | 2 | 7 |
+
+### Optional extension: list indexing and assignment
+
 ```python
 temperatures = [28, 31, 30]
 print(temperatures[0])   # 28
@@ -30,7 +44,7 @@ Lists support indexed assignment; strings do not because they are immutable.
 
 ## Examples
 
-Suppose offsets represent locations on a line. To examine the preceding reading only when it exists, make the boundary condition explicit:
+The following optional example uses a loop and selection. Suppose offsets represent locations on a line. To examine the preceding reading only when it exists, make the boundary condition explicit:
 
 ```python
 levels = [10, 12, 16]
@@ -48,6 +62,27 @@ At i = 0, using i - 1 would access the last item, which is valid Python but inco
 The length is not a valid non-negative index. Negative indices may conceal an off-by-one error. For nested lists, check the chosen row and the length of that particular row rather than assuming every row has the same length.
 
 ## Practice
+
+### Predict — String boundaries
+
+Predict the first and last characters and explain what would happen at position 6.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=code%20%3D%20%22SG2027%22%0Aprint%28code%5B0%5D%29%0Aprint%28code%5B-1%5D%29
+:width: 100%
+:title: Predict — String boundaries
+:::
+
+:::{admonition} Hint
+:class: dropdown
+The first position is zero; -1 accesses the final item.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+S and 7; index 6 raises IndexError because the last non-negative index is 5.
+:::
+
+### Optional extension practice
 
 - Predict: which elements are returned by indices 0, -1 and -3 for a three-item list? What about 3?
 - Modify: calculate consecutive differences using a loop starting at index 1.
