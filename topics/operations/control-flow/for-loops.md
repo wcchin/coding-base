@@ -1,6 +1,6 @@
 # For loops
 
-*Status: draft — editorial pilot, pending instructor review.*
+*Status: draft — editorial content approved by instructor (22 December 2026); final technical checks pending.*
 
 **Prerequisites:** [Variables](../../representation/variables-and-objects/variables.md), [Assignment](../expressions-and-statements/assignment.md), [Arithmetic operations](../expressions-and-statements/arithmetic-operations.md).
 
