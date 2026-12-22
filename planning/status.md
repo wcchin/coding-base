@@ -12,8 +12,10 @@
 - [x] Batch 2: Weeks 3–6 — 24 target readings, 20 placeholders developed; Edge cases refined for beginners
 - [x] Read back all 60 targeted pages; 48 new worked examples matched expected output and 37 exercise starters parsed successfully (22 December 2026)
 - [ ] Review the batch readings, exercise solutions and actual rendered build/browser behavior (including diagrams, hints and iframe runtime) before course release
-- [ ] Batch 3: Weeks 8–11 core and prerequisites
-- [ ] Batch 4: remaining core and supplementary readings
+- [x] Batch 3: Weeks 8–11 — 32 target readings, 21 placeholders developed; 11 existing readings retained, including five already in Batches 1–2
+- [x] Read back all 32 target readings and two new SVGs; 21 worked examples matched expected output and 24 exercise starters parsed; randomized search/sort/extremum and numerical recursion tests passed (22 December 2026)
+- [ ] Review Batch 3 readings, rendered diagrams and browser-based practice (particularly virtual-file examples) before release
+- [ ] Batch 4: 15 topics outside the Batches 1–3 target sets; retain/review existing drafts and develop remaining placeholders in the frozen inventory
 - [x] Add eight benchmark-related reference topics with draft readings: Sequences, Abstract data types, Matrices and multidimensional collections, Multiple representations, Higher-order functions, Sequence processing, Divide and conquer, Abstraction barriers
 - [ ] Review the eight new reference readings and validate worked examples and exercises
 - [x] Register four additional CS1010 benchmark topics (loop invariants, pre/postconditions, structural recursion, recursive backtracking); draft readings pending review
@@ -26,3 +28,7 @@ The 102-topic editorial scope and template are frozen for the first production b
 ## Production batches (22 December 2026)
 
 Batches 1 and 2 complete at draft-content level; 60 targeted readings (48 new drafts, two earlier drafts refined, ten existing drafts/pilots retained unchanged). The approved Variables and For loops content is preserved. The target set includes scheduled reading links plus prerequisite/supporting topics; not all are required pre-class readings. Readiness still depends on instructor review, build and browser tests. The 102-topic inventory and approved guide v1.2 are unchanged. See the course's private delivery mapping for the weekly list.
+
+## Batch 3 (22 December 2026)
+
+Weeks 8–11: 32 targeted readings (21 new drafts, 11 existing readings retained). Five overlap with the initial 60, so 87 distinct topics are now covered by the three production batches. Two original diagrams illustrate binary-search interval narrowing and recursive call-stack unwinding; both SVG files passed XML validation and repository read-back. All 21 new worked examples matched expected output; 24 exercise starters parsed, including additional exercises for key concepts. Also checked linear/binary search, selection sort and maximum on 120 generated collection cases and numerical recursion on 100 inputs. All 32 target pages verified without placeholders; topic and figure paths checked. Instructor review, JupyterBook build, rendered diagram and actual practice editor tests remain outstanding. File examples use temporary reproducible fixtures; verify virtual file behavior in the practice environment. No changes to the 102-topic inventory, assessment or delivery sequence.
