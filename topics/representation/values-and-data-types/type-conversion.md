@@ -1,37 +1,69 @@
 # Type conversion
 
-*Status: planned — content not yet developed.*
+*Status: draft — pending editorial and technical review.*
 
-**Prerequisites:** To be identified.
+**Prerequisites:** [Values and literals](values-and-literals.md), [Strings](strings.md)
 
 ## Overview
 
-TODO: Define the topic.
+Type conversion creates or obtains a result of another type when a supported conversion exists.
 
 ## Motivation
 
-TODO: Explain its purpose and relevance.
+A user may type digits as text, but numeric computations need numeric values.
 
 ## Concept
 
-TODO: Explain underlying principles and mental models.
+int converts suitable integer text or truncates a finite float towards zero; float converts numeric text or numbers to floating-point; str produces a textual representation. Converting text does not modify the original string. Invalid conversions may raise ValueError or TypeError. Choose the intended type rather than inferring it from appearance.
 
 ## Implementation
 
-TODO: Show Python syntax or omit when not applicable.
+```python
+raw = "12"
+count = int(raw)
+print(count + 3)
+print(int(-3.8))
+print(str(count) + " trips")
+```
+
+Expected output:
+
+```text
+15
+-3
+12 trips
+```
 
 ## Examples
 
-TODO: Add basic and applied worked examples.
+A route code "007" must often remain text, because int("007") loses its leading zeros. Conversely, numeric text "12" can be converted before addition.
 
 ## Common mistakes
 
-TODO: Explain common misconceptions and errors.
+int("2.5") raises ValueError; it does not parse arbitrary decimal text. int(2.5) truncates rather than rounding.
 
 ## Practice
 
-TODO: Add predict, modify and create exercises where applicable.
+### Modify — Apply the concept
+
+Convert the text "8.5" to a number, multiply by two, and display the result.
+
+:::{iframe} https://wcchin.github.io/coding-base/practice/index.html?code=raw%20%3D%20%228.5%22%0A%23%20Convert%20and%20display%20twice%20the%20value
+:width: 100%
+:title: Modify — Type conversion
+:::
+
+:::{admonition} Hint
+:class: dropdown
+Use float for decimal text.
+:::
+
+:::{admonition} Solution / self-check
+:class: dropdown
+print(float(raw) * 2) displays 17.0.
+:::
 
 ## Related topics
 
-TODO: Add links to prerequisites, complementary topics and next steps.
+- [Input and output](../../operations/data-manipulation/input-and-output.md)
+- [Programming errors](../../problem-solving/testing-and-debugging/programming-errors.md)
