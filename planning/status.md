@@ -26,7 +26,7 @@
 - [ ] Validate the six new/refined readings and review them before assigning them
 - [x] Populate all 102 topics at draft-content level
 
-The 102-topic editorial scope and template are frozen for the first production batch; revise only for substantive issues. Visuals are used selectively as defined in guide v1.2. Licensing awaits author confirmation.
+The 102-topic editorial scope and template are frozen for the first production batch; revise only for substantive issues. Visuals are used selectively as defined in guide v1.2. Licensing confirmed by the author: CC BY-NC-ND 4.0 for original content and MIT for original code. See [Licensing and attribution](../licensing.md).
 
 ## Production batches (22 December 2026)
 

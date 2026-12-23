@@ -102,7 +102,7 @@ Before a page is proposed for review:
 - [ ] Review language, accessibility, visual clarity and mobile layout where relevant.
 - [ ] Where visuals are used, confirm they accurately match code states, arrows and labels are unambiguous, assets resolve, and the rendered figure remains legible in both themes and on mobile.
 
-Use author-created examples and cite external material when actually relied on. The content licence awaits author confirmation; do not assume a licence or copy proprietary examples.
+Use author-created examples and cite external material when actually relied on. Original explanatory content uses CC BY-NC-ND 4.0 and original executable code uses MIT, as confirmed by the author. See [Licensing and attribution](../licensing.md). Do not assume third-party material is covered by these licences or copy proprietary examples.
 
 Use status labels honestly: **planned** = scope/placeholder; **draft** = written, awaiting review; **reviewed** = the instructor has accepted editorial/pedagogical quality and relevant checks have passed. Do not imply official approval or mark draft content reviewed merely because AI wrote or executed code. Record build or interactive testing limitations.
 

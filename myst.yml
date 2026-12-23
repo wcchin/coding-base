@@ -5,14 +5,20 @@ project:
   title: CodingBase
   subtitle: Learn, understand and apply programming
   github: wcchin/coding-base
+  copyright: "2026 Benny Chin"
+  license:
+    content: CC-BY-NC-ND-4.0
+    code: MIT
   description: A knowledge base for programming and computational problem-solving.
   authors:
   - name: Benny Chin
   toc:
   - file: index.md
   - file: reading-guide.md
-  - file: cs1010hs-ay26-27.md
+    children:
+    - file: cs1010hs-ay26-27.md
   - file: concepts.md
+  - file: licensing.md
   - file: topics/foundations/index.md
     children:
     - file: topics/foundations/computational-thinking/index.md

@@ -19,4 +19,11 @@ Select Settings → Pages → Source → GitHub Actions. Push to main or manuall
 
 ## Editorial guide
 
-See the [Content Authoring Guide](planning/content-authoring-guide.md), [topic inventory](planning/topic-inventory.md), [status](planning/status.md) and [topic template](templates/topic.md). Do not include private course materials or assessment solutions. Licensing to be confirmed by the author.
+See the [Content Authoring Guide](planning/content-authoring-guide.md), [topic inventory](planning/topic-inventory.md), [status](planning/status.md) and [topic template](templates/topic.md). Do not include private course materials or assessment solutions.
+
+
+## Licensing
+
+© 2026 Benny Chin · Content **CC BY-NC-ND 4.0** · Code **MIT**.
+
+Original explanations, diagrams and other book content use [CC BY-NC-ND 4.0](LICENSE-CONTENT.txt). Original executable code, including embedded code listings and the browser practice editor, uses [MIT](LICENSE-CODE.txt). Third-party material retains its own terms. See [LICENSE.md](LICENSE.md) and [Licensing and attribution](licensing.md) for scope and attribution. Project-level licence metadata supplies article-header notices; `assets/page-footer.md` supplies the shared page footer.

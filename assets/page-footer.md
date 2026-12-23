@@ -1,3 +1,3 @@
-CodingBase · [Benny Chin](https://wcchin.github.io)
+© 2026 [Benny Chin](https://wcchin.github.io) · Content [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Code [MIT](https://opensource.org/license/mit)
 
-[Suggest a correction](https://github.com/wcchin/coding-base/issues/new)
+[Licensing and attribution](../licensing.md) · [Suggest a correction](https://github.com/wcchin/coding-base/issues/new)

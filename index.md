@@ -11,4 +11,4 @@ This book is under development. Some topic pages are draft readings; others rema
 - [Operations](topics/operations/index.md)
 - [Problem-solving](topics/problem-solving/index.md)
 
-[Concept index](concepts.md) · [Reading guide](reading-guide.md) · [DSA Concepts](https://wcchin.github.io/dsa-concepts/)
+[Concept index](concepts.md) · [Reading guide](reading-guide.md) · [Licensing and attribution](licensing.md) · [DSA Concepts](https://wcchin.github.io/dsa-concepts/)
