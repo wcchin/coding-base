@@ -125,6 +125,7 @@ Browse by domain and category.
 ### Problem formulation
 
 - [Problem-solving approaches](topics/problem-solving/problem-formulation/problem-solving-approaches.md)
+- [Socratic inquiry in programming](topics/problem-solving/problem-formulation/socratic-inquiry-in-programming.md)
 - [Problem definition](topics/problem-solving/problem-formulation/problem-definition.md)
 - [Inputs and outputs](topics/problem-solving/problem-formulation/inputs-and-outputs.md)
 - [Requirements and constraints](topics/problem-solving/problem-formulation/requirements-and-constraints.md)

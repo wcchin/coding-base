@@ -47,3 +47,5 @@ Added Problem-solving approaches as a separate supplementary draft reading for b
 ## Problem-solving integration (23 December 2026)
 
 Linked the supplementary approaches reading to the existing program development process, developed the problem-solving and programming patterns overview pages, and added an original development-cycle diagram. The 102 core topics plus one supplementary reading remain unchanged. Rendered diagram and deployed-page checks are pending.
+
+Added the supplementary draft reading Socratic inquiry in programming, with a worked debugging dialogue, self-questioning, AI-assisted learning guidance and a self-check exercise. Navigation, inventory and overview cross-link updated. Editorial and rendered-page review remain pending.

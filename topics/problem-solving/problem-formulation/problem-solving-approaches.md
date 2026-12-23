@@ -43,7 +43,7 @@ Useful questions for programming include:
 | Alternatives | Could another approach work? |
 | Implications | When might my solution fail, and why? |
 
-These questions can be used while working independently, discussing a problem with others or evaluating suggestions from an AI assistant. They help us discover and revise our own thinking; they do not replace direct explanations or feedback when those are needed.
+These questions can be used while working independently, discussing a problem with others or evaluating suggestions from an AI assistant. They help us discover and revise our own thinking; they do not replace direct explanations or feedback when those are needed. See [Socratic inquiry in programming](socratic-inquiry-in-programming.md) for a worked debugging dialogue and examples of self-questioning.
 
 ### TOAD: Thinking, Observing, Analysing and Deciding
 

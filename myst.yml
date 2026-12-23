@@ -119,6 +119,7 @@ project:
     - file: topics/problem-solving/problem-formulation/index.md
       children:
       - file: topics/problem-solving/problem-formulation/problem-solving-approaches.md
+      - file: topics/problem-solving/problem-formulation/socratic-inquiry-in-programming.md
       - file: topics/problem-solving/problem-formulation/problem-definition.md
       - file: topics/problem-solving/problem-formulation/inputs-and-outputs.md
       - file: topics/problem-solving/problem-formulation/requirements-and-constraints.md
