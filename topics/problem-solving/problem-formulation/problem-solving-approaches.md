@@ -96,6 +96,7 @@ Choose an everyday problem, such as estimating the time needed to travel to camp
 - [Problem definition](problem-definition.md)
 - [Requirements and constraints](requirements-and-constraints.md)
 - [Test cases](../testing-and-debugging/test-cases.md)
+- [Program development process](../program-design/program-development-process.md) — turn these approaches into a practical programming workflow.
 
 ## References and further reading
 
