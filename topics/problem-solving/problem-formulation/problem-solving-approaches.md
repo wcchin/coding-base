@@ -20,10 +20,12 @@ Three complementary approaches can support these habits.
 
 In *How to Solve It*, mathematician George Pólya (1945) outlined a four-part approach to mathematical problem solving. Adapted to programming:
 
-1. **Understand the problem:** Identify the task, available information, desired result and constraints.
-2. **Devise a plan:** Choose a strategy, break the task into smaller parts and describe a possible procedure.
-3. **Carry out the plan:** Implement the procedure and check the individual steps.
-4. **Look back:** Test the solution, examine its limitations and consider whether a better approach exists.
+| Step | Guiding question |
+| --- | --- |
+| 1. Understand the problem | What is the task, what information is available, and what result and constraints must be considered? |
+| 2. Devise a plan | What strategy, smaller tasks and procedure could help me solve the problem? |
+| 3. Carry out the plan | How can I implement the procedure and check each step? |
+| 4. Look back | Does the solution work, what are its limitations, and is there a better approach? |
 
 The process is not a rigid sequence. A failed test may prompt us to change the plan or reconsider our understanding of the problem.
 
@@ -33,11 +35,13 @@ Socratic inquiry uses purposeful, sustained questioning to examine reasoning rat
 
 Useful questions for programming include:
 
-- **Clarification:** What exactly does the problem ask for?
-- **Assumptions:** What am I taking for granted?
-- **Evidence:** How do I know the result is correct?
-- **Alternatives:** Could another approach work?
-- **Implications:** When might my solution fail, and why?
+| Question type | Guiding question |
+| --- | --- |
+| Clarification | What exactly does the problem ask for? |
+| Assumptions | What am I taking for granted? |
+| Evidence | How do I know the result is correct? |
+| Alternatives | Could another approach work? |
+| Implications | When might my solution fail, and why? |
 
 These questions can be used while working independently, discussing a problem with others or evaluating suggestions from an AI assistant. They help us discover and revise our own thinking; they do not replace direct explanations or feedback when those are needed.
 
