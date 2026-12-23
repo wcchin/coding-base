@@ -1,9 +1,6 @@
 # Problem formulation
 
-*Planned category overview.*
-
-- [Problem-solving approaches](problem-solving-approaches.md)
-- [Socratic inquiry in programming](socratic-inquiry-in-programming.md)
+Define a problem before designing a solution. For broader techniques see [Inquiry and problem-solving approaches](../inquiry-approaches/index.md).
 - [Problem definition](problem-definition.md)
 - [Inputs and outputs](inputs-and-outputs.md)
 - [Requirements and constraints](requirements-and-constraints.md)

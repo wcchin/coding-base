@@ -49,3 +49,7 @@ Added Problem-solving approaches as a separate supplementary draft reading for b
 Linked the supplementary approaches reading to the existing program development process, developed the problem-solving and programming patterns overview pages, and added an original development-cycle diagram. The 102 core topics plus one supplementary reading remain unchanged. Rendered diagram and deployed-page checks are pending.
 
 Added the supplementary draft reading Socratic inquiry in programming, with a worked debugging dialogue, self-questioning, AI-assisted learning guidance and a self-check exercise. Navigation, inventory and overview cross-link updated. Editorial and rendered-page review remain pending.
+
+## Inquiry and problem-solving reference collection (23 December 2026)
+
+Added ten supplementary draft readings and a category index; retained the existing overview and Socratic inquiry reading at their original paths. Navigation and concept inventory now include 102 core + 12 supplementary readings (114 total, excluding category indexes). TOAD remains a brief developing perspective in the overview only. No additional required or examinable course content. Source and link checks completed; editorial review, build and rendered-page checks remain pending.

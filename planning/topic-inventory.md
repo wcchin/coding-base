@@ -122,10 +122,23 @@ The inventory includes planned and draft reference readings. Category pages are 
 
 ## Problem-solving
 
+### Inquiry and problem-solving approaches (supplementary)
+
+- Problem-solving approaches (overview)
+- Pólya's problem-solving process
+- Socratic inquiry in programming
+- Scientific inquiry
+- Geographical inquiry (Esri)
+- Geo-Inquiry (National Geographic)
+- OTAS: Observe, Think, Assess, Show
+- Design thinking
+- Engineering design
+- Decision analysis
+- PRIMM
+- 5E instructional model
+
 ### Problem formulation
 
-- Problem-solving approaches (supplementary introductory reading)
-- Socratic inquiry in programming (supplementary practical reading)
 - Problem definition
 - Inputs and outputs
 - Requirements and constraints

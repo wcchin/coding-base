@@ -122,10 +122,23 @@ Browse by domain and category.
 
 ## Problem-solving
 
+### Inquiry and problem-solving approaches (supplementary)
+
+- [Problem-solving approaches: overview](topics/problem-solving/problem-formulation/problem-solving-approaches.md)
+- [Pólya's problem-solving process](topics/problem-solving/inquiry-approaches/polya-problem-solving.md)
+- [Socratic inquiry in programming](topics/problem-solving/problem-formulation/socratic-inquiry-in-programming.md)
+- [Scientific inquiry](topics/problem-solving/inquiry-approaches/scientific-inquiry.md)
+- [Geographical inquiry (Esri)](topics/problem-solving/inquiry-approaches/esri-geographic-inquiry.md)
+- [Geo-Inquiry (National Geographic)](topics/problem-solving/inquiry-approaches/geo-inquiry-national-geographic.md)
+- [OTAS: Observe, Think, Assess, Show](topics/problem-solving/inquiry-approaches/otas.md)
+- [Design thinking](topics/problem-solving/inquiry-approaches/design-thinking.md)
+- [Engineering design](topics/problem-solving/inquiry-approaches/engineering-design.md)
+- [Decision analysis](topics/problem-solving/inquiry-approaches/decision-analysis.md)
+- [PRIMM](topics/problem-solving/inquiry-approaches/primm.md)
+- [5E instructional model](topics/problem-solving/inquiry-approaches/bscs-5e.md)
+
 ### Problem formulation
 
-- [Problem-solving approaches](topics/problem-solving/problem-formulation/problem-solving-approaches.md)
-- [Socratic inquiry in programming](topics/problem-solving/problem-formulation/socratic-inquiry-in-programming.md)
 - [Problem definition](topics/problem-solving/problem-formulation/problem-definition.md)
 - [Inputs and outputs](topics/problem-solving/problem-formulation/inputs-and-outputs.md)
 - [Requirements and constraints](topics/problem-solving/problem-formulation/requirements-and-constraints.md)
