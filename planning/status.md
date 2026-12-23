@@ -43,3 +43,7 @@ All 15 topics outside the previous production batches are now covered: 11 new dr
 ## Supplementary introductory reading (23 December 2026)
 
 Added Problem-solving approaches as a separate supplementary draft reading for beginners (Pólya, Socratic inquiry and TOAD). The original 102-topic production scope is unchanged; the supplementary page is included in the navigation and inventory. Editorial review and deployed-page verification remain pending.
+
+## Problem-solving integration (23 December 2026)
+
+Linked the supplementary approaches reading to the existing program development process, developed the problem-solving and programming patterns overview pages, and added an original development-cycle diagram. The 102 core topics plus one supplementary reading remain unchanged. Rendered diagram and deployed-page checks are pending.
