@@ -11,6 +11,7 @@ project:
   toc:
   - file: index.md
   - file: reading-guide.md
+  - file: cs1010hs-ay26-27.md
   - file: concepts.md
   - file: topics/foundations/index.md
     children:

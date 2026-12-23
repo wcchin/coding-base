@@ -4,6 +4,8 @@
 
 This book is under development. Some topic pages are draft readings; others remain placeholders. Draft content is pending editorial review.
 
+**Weekly learning pathway:** [CS1010HS AY26/27](cs1010hs-ay26-27.md)
+
 - [Foundations](topics/foundations/index.md)
 - [Representation](topics/representation/index.md)
 - [Operations](topics/operations/index.md)

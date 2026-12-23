@@ -4,6 +4,6 @@ The book is organised conceptually rather than by teaching week. Start with foun
 
 Python is the initial implementation language; concepts should remain transferable where possible.
 
-CodingBase is a reference resource rather than a course syllabus. A course may prescribe a subset or sequence of readings; the presence of a topic does not imply that it is required for any particular course.
+CodingBase is a reference resource rather than a course syllabus. For the current CS1010HS sequence, see [CS1010HS AY26/27](cs1010hs-ay26-27.md). Topics outside the assigned sequence are supplementary references.
 
 If you are new to programming, start with [Problem-solving approaches](topics/problem-solving/problem-formulation/problem-solving-approaches.md) for an introduction to problem-solving, questioning and judgment. No prior coding experience is required.
