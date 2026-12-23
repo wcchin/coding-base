@@ -1,9 +1,15 @@
 # Problem-solving
 
-*Planned domain overview.*
+Programming combines understanding a problem with designing, implementing and evaluating a solution. The process is iterative: an unexpected result may lead us to revisit the original requirements.
 
-- [Problem formulation](problem-formulation/index.md)
-- [Programming patterns](programming-patterns/index.md)
-- [Algorithms](algorithms/index.md)
-- [Testing and debugging](testing-and-debugging/index.md)
-- [Program design](program-design/index.md)
+Start with [Problem-solving approaches](problem-formulation/problem-solving-approaches.md), a language-independent introduction to Pólya, Socratic inquiry and TOAD. Then use the [Program development process](program-design/program-development-process.md) to organise your work.
+
+## Explore the topics
+
+- [Problem formulation](problem-formulation/index.md) — define the task, inputs, outputs, assumptions and constraints.
+- [Program design](program-design/index.md) — plan and organise a maintainable solution.
+- [Algorithms](algorithms/index.md) — select or develop procedures for solving problems.
+- [Testing and debugging](testing-and-debugging/index.md) — examine results, identify errors and refine solutions.
+- [Programming patterns](programming-patterns/index.md) — recognise reusable solutions and apply them to new problems.
+
+These areas support one another. After solving a problem, reflect on which ideas can transfer to a different task.
