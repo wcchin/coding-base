@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-labelledby="title desc">
+<title id="title">Iterative program development</title><desc id="desc">Understand, design, implement, test and evaluate in sequence. Evaluation can send the programmer back to any earlier stage, including understanding.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#364152"/></marker></defs>
+<rect x="2" y="2" width="476" height="386" rx="12" fill="#f8fafc" stroke="#64748b"/>
+<g fill="#e2e8f0" stroke="#64748b" stroke-width="1.5">
+<rect x="24" y="20" width="280" height="48" rx="7"/>
+<rect x="24" y="90" width="280" height="48" rx="7"/>
+<rect x="24" y="160" width="280" height="48" rx="7"/>
+<rect x="24" y="230" width="280" height="48" rx="7"/>
+<rect x="24" y="300" width="280" height="48" rx="7"/>
+</g>
+<g fill="#182235" font-family="system-ui, sans-serif" font-size="19" font-weight="600" text-anchor="middle">
+<text x="164" y="50">Understand</text>
+<text x="164" y="120">Design</text>
+<text x="164" y="190">Implement</text>
+<text x="164" y="260">Test</text>
+<text x="164" y="330">Evaluate</text>
+</g>
+<g fill="none" stroke="#364152" stroke-width="2" marker-end="url(#arrow)">
+<path d="M164 68 V88"/>
+<path d="M164 138 V158"/>
+<path d="M164 208 V228"/>
+<path d="M164 278 V298"/>
+<path d="M304 324 H420 V44 H309" stroke-dasharray="6 4"/>
+</g>
+<rect x="350" y="154" width="115" height="58" fill="#f8fafc"/>
+<text x="407" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#182235">Refine and</text>
+<text x="407" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#182235">revisit</text>
+</svg>
