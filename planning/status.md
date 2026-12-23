@@ -39,3 +39,7 @@ Weeks 8–11: 32 targeted readings (21 new drafts, 11 existing readings retained
 ## Batch 4 and initial content production milestone (22 December 2026)
 
 All 15 topics outside the previous production batches are now covered: 11 new drafts and four earlier readings refined with additional hints/self-checks. Two original SVG visuals explain binary place values and categorical bar charts. All 15 worked examples (including four retained readings) produced the expected results, 13 executable exercise starters passed parsing, and both SVG files passed XML validation. Read back all 102 topic files and confirmed no remaining planned-content placeholders; the 102-topic concept index, inventory and MyST navigation agree, and all internal topic references and five linked SVG figures resolve. This closes the frozen content-production scope, not the technical or editorial release gate. The approved pilot pages and guide v1.2 remain unchanged. Next: validate the deployed site and browser practice, then complete editorial review and prepare weekly CS1010HS delivery materials. Do not add new topics unless a substantive curriculum gap is established.
+
+## Supplementary introductory reading (23 December 2026)
+
+Added Problem-solving approaches as a separate supplementary draft reading for beginners (Pólya, Socratic inquiry and TOAD). The original 102-topic production scope is unchanged; the supplementary page is included in the navigation and inventory. Editorial review and deployed-page verification remain pending.

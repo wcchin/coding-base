@@ -124,6 +124,7 @@ The inventory includes planned and draft reference readings. Category pages are 
 
 ### Problem formulation
 
+- Problem-solving approaches (supplementary introductory reading)
 - Problem definition
 - Inputs and outputs
 - Requirements and constraints

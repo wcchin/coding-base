@@ -124,6 +124,7 @@ Browse by domain and category.
 
 ### Problem formulation
 
+- [Problem-solving approaches](topics/problem-solving/problem-formulation/problem-solving-approaches.md)
 - [Problem definition](topics/problem-solving/problem-formulation/problem-definition.md)
 - [Inputs and outputs](topics/problem-solving/problem-formulation/inputs-and-outputs.md)
 - [Requirements and constraints](topics/problem-solving/problem-formulation/requirements-and-constraints.md)
