@@ -14,7 +14,17 @@ Starting with a clear plan makes it easier to locate mistakes when results diffe
 
 ## Concept
 
-Begin with requirements; choose representations and a simple algorithm; write a small working implementation; test normal, boundary and invalid situations consistent with the contract; diagnose mismatches before refining. Testing may reveal an unclear requirement and send you back to the problem definition. Document decisions rather than blindly changing code.
+The [problem-solving approaches](../problem-formulation/problem-solving-approaches.md) reading introduces Pólya's four-part process. In programming, we can make the implementation, testing and evaluation work explicit:
+
+1. Understand the requirements, inputs, outputs and constraints.
+2. Design a solution using suitable representations and an algorithm.
+3. Implement a small working program.
+4. Test it against independently calculated expectations, including boundary cases.
+5. Evaluate the evidence, diagnose discrepancies and refine the solution.
+
+![Five stages of program development: understand, design, implement, test and evaluate, with a feedback arrow from evaluate to understand.](../../../assets/diagrams/program-development-cycle.svg)
+
+These stages are not strictly sequential. A failed test may reveal a coding mistake, a poor design or an unclear requirement. Return to the relevant stage rather than blindly editing code. Once the solution works for the intended domain, consider what can be generalised and reused.
 
 ## Implementation
 
@@ -60,3 +70,8 @@ For 125 seconds the expected result is 2 minutes and 5 seconds; zero yields 0 an
 - [Debugging](../testing-and-debugging/debugging.md)
 - [Test cases](../testing-and-debugging/test-cases.md)
 - [Code readability](code-readability.md)
+- [Programming patterns](../programming-patterns/index.md)
+
+## Further reading
+
+- [CS1010S: Introduction to problem solving](https://www.comp.nus.edu.sg/~nityalak/CS1010S/Problem_Solving/Introduction/) — an adaptation of Pólya's process to programming, with reflection and generalisation.
