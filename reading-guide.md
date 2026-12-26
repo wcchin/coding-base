@@ -2,6 +2,8 @@
 
 The book is organised conceptually rather than by teaching week. Start with foundations, explore representations and operations, and combine them through problem-solving. Prerequisite and related-topic links will be developed as pages are written.
 
+The [Representation and Process framework](topics/foundations/computational-thinking/computational-thinking.md) connects the four core components: data representation, visual representation, operations and control flow. Foundations and problem-solving provide supporting concepts and strategies.
+
 Python is the initial implementation language; concepts should remain transferable where possible.
 
 CodingBase is a reference resource rather than a course syllabus. For the current CS1010HS sequence, see [CS1010HS AY26/27](cs1010hs-ay26-27.md). Topics outside the assigned sequence are supplementary references.

@@ -16,6 +16,27 @@ Suppose a community wants to compare daily water use. A vague request to underst
 
 Identify the desired output, decide what input information is needed, remove irrelevant detail, break the problem into steps and generalise a solution to other cases. These activities may be revisited when a test reveals an incorrect assumption. Decomposition separates subtasks; abstraction selects relevant information. An algorithm describes the operations to perform.
 
+### Representation and process
+
+A useful framework for designing computational solutions distinguishes **Representation** (how information is represented) and **Process** (how information is processed). Each has two complementary components.
+
+| Domain | Component | Question |
+|---|---|---|
+| Representation | Data representation | How do we encode, organise and store information? |
+| Representation | Visual representation | How do we present information for interpretation? |
+| Process | Operations | What do we do with the information? |
+| Process | Control flow | When, in what order and under what conditions do we perform operations? |
+
+Data representations include values, types, data structures and files. Visual representations include tables, charts, diagrams and maps. Operations include calculations, comparisons and transformations. Control flow includes sequence, selection and iteration, as well as function calls and recursion. Functions and algorithms often combine multiple components.
+
+The components interact rather than form four successive steps. A calculation operates on numerical values, a loop controls how often it runs, and a table can present the results. Decomposition, pattern recognition, abstraction and algorithm design help us decide how to combine the components. Problem formulation, testing and evaluation apply throughout.
+
+### Why this matters for research
+
+Computational thinking helps make questions and assumptions explicit and develop repeatable procedures that can be tested, refined and applied to many observations.
+
+Suppose we want to understand how students travel to campus. We might represent student codes as strings to preserve leading zeros, travel modes as categories and travel times as numbers in minutes. We can calculate and compare durations, repeat the same procedure across records, and present findings as tables or charts. Choosing the wrong representation can discard information or suggest invalid comparisons. A working program is only part of good research: the question, data and interpretation also need to be sound.
+
 ## Implementation
 
 ```python
@@ -59,3 +80,5 @@ Two durations in minutes, add them and divide by two; e.g. 20 and 30 yield 25 mi
 - [Algorithms](algorithms.md)
 - [Problem definition](../../problem-solving/problem-formulation/problem-definition.md)
 - [Abstraction and decomposition](abstraction-and-decomposition.md)
+- [Representation](../../representation/index.md)
+- [Operations and control flow](../../operations/index.md)
