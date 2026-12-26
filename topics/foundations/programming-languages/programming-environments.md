@@ -54,6 +54,34 @@ A computational notebook combines text with executable code cells and displayed 
 
 A browser-based editor can execute Python through a browser runtime such as Pyodide. This reduces installation effort but does not guarantee access to native graphical windows or every local library. Code that relies on local files or native interfaces may behave differently from code running in a desktop interpreter.
 
+### Multiple Python installations and environments
+
+A computer may have several Python installations at the same time, on Windows, macOS or Linux. For example, one Python executable might be provided by a desktop IDE, another by Python.org, and another by an environment manager. These may have different Python versions, installed libraries and configurations. Even two installations of the same Python version need not be the same environment.
+
+When you run a script in an IDE, its selected interpreter executes the code. When you enter `python` or `python3` in a system terminal, the operating system's command lookup (including its PATH, the list of directories searched for executable programs) determines which command runs. On Windows, the Python launcher or install manager may also select a version using `py`. Installing an IDE does not necessarily make its bundled interpreter available through these commands.
+
+To examine the interpreter actually running your program, run these statements in an IDE's Python console or save them in a script:
+
+```python
+import sys
+
+print(sys.version)
+print(sys.executable)
+```
+
+The first output gives the Python version; the second gives the executable's path. Compare both outputs from the IDE and the system terminal. For example, these are commands to enter in the **system terminal**, not the Python console:
+
+| Operating system | Typical command |
+|---|---|
+| Windows | `py -c "import sys; print(sys.version); print(sys.executable)"` |
+| macOS / Linux | `python3 -c "import sys; print(sys.version); print(sys.executable)"` |
+
+On Windows, `python` may also work and `py --list` can list registered versions if the launcher supports it. On macOS or Linux, `command -v python3` shows how the shell resolves that command. The commands are examples; availability depends on what has been installed.
+
+An IDE can be configured to use a different local interpreter. For example, Spyder's **Preferences > Python interpreter** allows selection of an executable. Follow the IDE's instructions for any required compatible kernel package and restart its kernel. Re-run the diagnostic code to verify the change. Do not remove other Python installations just because their versions differ.
+
+Different executable paths are not automatically an error. The same standard-language program often works on both interpreters. However, a library available in one environment may be absent from another, or a native graphical dependency such as Tk may differ. When troubleshooting, identify the active interpreter before installing anything.
+
 ### Comparing execution modes
 
 | Mode | Source | State between runs | Typical use |
@@ -138,3 +166,5 @@ The console normally displays 5 automatically. A script normally produces no vis
 - [Using the Python interpreter](https://docs.python.org/3/tutorial/interpreter.html)
 - [Introducing IPython](https://ipython.readthedocs.io/en/stable/interactive/tutorial.html)
 - [Spyder editor documentation](https://docs.spyder-ide.org/current/panes/editor.html)
+- [Python on Windows](https://docs.python.org/3/using/windows.html)
+- [Spyder FAQ: selecting an interpreter](https://docs.spyder-ide.org/current/en/faq.html)
