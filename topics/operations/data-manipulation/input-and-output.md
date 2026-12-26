@@ -14,7 +14,7 @@ A calculator is more useful if the user can supply values rather than editing so
 
 ## Concept
 
-The input(prompt) function displays an optional prompt and returns a string without the final newline. Convert numeric text explicitly before arithmetic. print accepts one or more objects and normally separates them by spaces, ending with a newline. Output formatting does not change the values themselves. For practice in environments without interactive input, use a fixed string and apply the same conversion.
+The input(prompt) function displays an optional prompt and returns a string without the final newline. Convert numeric text explicitly before arithmetic. print accepts one or more objects and normally separates them by spaces, ending with a newline. Output formatting does not change the values themselves. The CodingBase browser practice editor (including embedded lecture examples) does not currently support interactive `input()` prompts. Use a fixed string to simulate the text returned by `input()`, or run the interactive version in a local Python terminal or IDE console.
 
 ## Implementation
 
@@ -32,7 +32,15 @@ Total: 12
 
 ## Examples
 
-In a terminal replace the first line by raw = input("Number of trips: "). For numeric input 6 the output is Total: 12. Invalid numerical text raises ValueError when converted. Separate obtaining data, calculating and displaying.
+For actual interactive input, run this program in a local Python terminal or IDE console:
+
+```python
+raw = input("Number of trips: ")
+trips = int(raw)
+print("Total:", trips * 2)
+```
+
+For numeric input 6 the output is `Total: 12`. Invalid numerical text raises `ValueError` when converted. Separate obtaining data, calculating and displaying. The text the user enters and the text displayed are external representations; `trips` is bound to an integer within the program.
 
 ## Common mistakes
 

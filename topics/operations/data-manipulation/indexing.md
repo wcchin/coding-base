@@ -30,6 +30,8 @@ print(code[-1])  # 7
 |---|---|---|---|---|---|---|
 | Character | S | G | 2 | 0 | 2 | 7 |
 
+For a fixed-width identifier, position describes the meaning of a character. For `code = "p052"`, `code[0]` retrieves the pickup-zone letter and `code[3]` retrieves the package-count character. Both results are strings. Use `int(code[3])` only when the character represents a quantity; use [slicing](slicing.md) to extract both shelf digits at once.
+
 ### Optional extension: list indexing and assignment
 
 ```python

@@ -52,7 +52,7 @@ A computational notebook combines text with executable code cells and displayed 
 
 ### Browser-based programming environments
 
-A browser-based editor can execute Python through a browser runtime such as Pyodide. This reduces installation effort but does not guarantee access to native graphical windows or every local library. Code that relies on local files or native interfaces may behave differently from code running in a desktop interpreter.
+A browser-based editor can execute Python through a browser runtime such as Pyodide. This reduces installation effort but does not guarantee access to native graphical windows or every local library. Code that relies on local files or native interfaces may behave differently from code running in a desktop interpreter. CodingBase's embedded editor creates a fresh global namespace on each run (module state may persist until reset) and currently does not support interactive `input()` prompts. For examples using `input()`, replace the prompt with a fixed string, or run the original program in a local terminal or Python console.
 
 ### Multiple Python installations and environments
 

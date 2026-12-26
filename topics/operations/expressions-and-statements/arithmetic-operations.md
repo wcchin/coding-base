@@ -36,7 +36,27 @@ Expected output:
 
 ## Examples
 
-With 17 objects and boxes of size 5, there are three full boxes and two remaining. Negative floor division is not truncation towards zero.
+With 17 objects and boxes of size 5, there are three full boxes and two remaining. For non-negative integer counts and a positive capacity, floor division counts the full boxes and modulo counts the leftovers. Negative floor division is not truncation towards zero.
+
+```python
+objects = 17
+capacity = 5
+full = objects // capacity
+remaining = objects % capacity
+print(full, remaining)
+print(full * capacity + remaining)
+```
+
+Expected output: `3 2` and `17` on separate lines. Reconstructing the original count is one check on the result. Also test distinct cases: zero objects, an exact fit and one extra object.
+
+| Objects (capacity 5) | Full boxes | Leftovers |
+|---:|---:|---:|
+| 0 | 0 | 0 |
+| 5 | 1 | 0 |
+| 6 | 1 | 1 |
+| 17 | 3 | 2 |
+
+Choose positive capacity; a zero divisor is outside this problem's valid input. For grouping arithmetic, see [operator precedence](operator-precedence.md).
 
 ## Common mistakes
 

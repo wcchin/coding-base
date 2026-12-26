@@ -53,3 +53,7 @@ Added the supplementary draft reading Socratic inquiry in programming, with a wo
 ## Inquiry and problem-solving reference collection (23 December 2026)
 
 Added ten supplementary draft readings and a category index; retained the existing overview and Socratic inquiry reading at their original paths. Navigation and concept inventory now include 102 core + 12 supplementary readings (114 total, excluding category indexes). TOAD remains a brief developing perspective in the overview only. No additional required or examinable course content. Source and link checks completed; editorial review, build and rendered-page checks remain pending.
+
+## Weeks 1–2 alignment pass (27 December 2026)
+
+Reviewed the readings linked from the first two lecture decks and the weekly pathway (including the Python and programming environments references). Aligned the conceptual framework to Data and Process (internal/external representation, operations/control flow) in the computational thinking reading, domain introductions, reading guide and weekly pathway. Expanded the representation overview and selected values/types, strings, conversion, arithmetic, indexing and input/output explanations to complement lecture examples. Preserved the instructor-approved Variables reading and unchanged navigation/URLs. Documented the current Pyodide input limitation; no runtime changes. This is a targeted content pass, not a final release approval or browser/build validation. Structural taxonomy reconsideration remains deferred until later lecture development.

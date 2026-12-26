@@ -2,7 +2,7 @@
 
 The book is organised conceptually rather than by teaching week. Start with foundations, explore representations and operations, and combine them through problem-solving. Prerequisite and related-topic links will be developed as pages are written.
 
-The [Representation and Process framework](topics/foundations/computational-thinking/computational-thinking.md) connects the four core components: data representation, visual representation, operations and control flow. Foundations and problem-solving provide supporting concepts and strategies.
+The [Data and Process framework](topics/foundations/computational-thinking/computational-thinking.md) connects four components: internal representation, external representation, operations and control flow. The existing Representation and Operations reference sections broadly correspond to Data and Process. Foundations and Problem-solving provide supporting concepts and strategies.
 
 Python is the initial implementation language; concepts should remain transferable where possible.
 

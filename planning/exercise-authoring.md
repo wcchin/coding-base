@@ -14,3 +14,5 @@ Change the price to 12 and run.
 ```
 
 Hints and solutions use standard MyST dropdown admonitions. Predict asks for a mental trace before Run; Modify provides working or incomplete code; Create provides a blank or minimal starter. Each iframe has its own lazy-loaded worker for isolation; runtime sharing is deferred. No automated grading. Keep private assessment solutions out of the public site. Test multiple editors, Reset, Stop, theme, and output before scaling.
+
+For interactive-input examples, use a fixed string in the iframe and label it as simulated input. Provide the original `input()` example for local execution where appropriate. The browser editor does not currently provide interactive stdin.

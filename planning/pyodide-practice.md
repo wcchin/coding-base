@@ -19,3 +19,7 @@ The embedded editor follows the book's light/dark class and iframe colour scheme
 ## Second iteration
 
 Starter code now comes from the iframe URL query parameter. Three independent PMC exercises are provided on For loops; see exercise-authoring.md. Browser validation of this iteration is pending.
+
+## Current limitation and follow-up (27 December 2026)
+
+Interactive `input()` remains unsupported: the worker's stdin callback returns no input. Course slides and reference exercises use explicitly labelled simulated input strings; actual prompts require a local interpreter. Implementing interactive stdin is a separate development task. Before changing the runtime, evaluate prompt UX, worker communication, cancellation/timeouts, iframe isolation and accessibility. Preserve the current URL-based starter-code workflow.

@@ -36,7 +36,16 @@ Expected output:
 
 ## Examples
 
-A route code "007" must often remain text, because int("007") loses its leading zeros. Conversely, numeric text "12" can be converted before addition.
+A route code `"007"` must often remain text, because converting it to an integer loses its leading zeros. Conversely, numeric text `"12"` can be converted before addition. Decide which fields represent quantities and which represent identifiers before converting.
+
+```python
+route = "007"
+raw_passengers = "03"
+passengers = int(raw_passengers)
+print(route, passengers * 2)
+```
+
+Expected output: `007 6`. The route retains its width while the passenger count becomes a number. Converting the result back with `str(int(route))` would produce `"7"`, not `"007"`.
 
 ## Common mistakes
 
