@@ -1,6 +1,6 @@
-# Control flow
+# Control flow constructs
 
-*Planned category overview.*
+Sequence, selection and iteration are the fundamental constructs that determine execution order. They sit within the [Control flow](../control-flow-component.md) component of Process.
 
 - [Sequential execution](sequential-execution.md)
 - [Conditional statements](conditional-statements.md)

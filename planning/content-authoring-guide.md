@@ -1,12 +1,12 @@
 # CodingBase Content Authoring Guide
 
-Version 1.2 — instructor-approved editorial standard, frozen 22 December 2026. Technical verification of the pilot pages remains pending.
+Version 1.2 — instructor-approved editorial standard, frozen 22 December 2026. Technical verification of the pilot pages remains pending. Navigation structure updated 29 December 2026 without changing the approved editorial page template.
 
 ## 1. Purpose and audience
 
 CodingBase is a course-independent knowledge base for programming and computational problem-solving. Its immediate audience includes absolute beginners and non-computing majors; write for independent learning and future reference, not only for one semester. Python 3 is the initial implementation language. Explain general concepts in transferable terms, then make language-specific behavior explicit.
 
-The four domains are Foundations (how computation works), Representation (how information is modeled), Operations (how information is processed), and Problem-solving (how concepts are combined). Retain the inventory and existing paths unless a demonstrated gap warrants change. One page should answer one principal conceptual question. Link rather than duplicate an explanation owned by another page.
+The four navigation domains are Foundations (how computation works), Data (what we work with), Process (what we do with it), and Problem-solving (how concepts are combined). Data comprises internal representation and external representation; Process comprises operations and control flow. These components interact and are not mutually exclusive categories. Existing topic paths are retained for stable links. Retain the inventory and existing paths unless a demonstrated gap warrants change. One page should answer one principal conceptual question. Link rather than duplicate an explanation owned by another page.
 
 Course-specific lecture sequences, assessment materials and student data belong in private course repositories. CodingBase is broader than the CMS syllabus: prepare both core (P0) and supplementary benchmark (P1) readings; defer P2 enrichment until priorities are met. These priorities are internal scheduling labels, not difficulty labels or declarations that topics are compulsory or examinable. CS1010HS slides, videos and labs must independently and explicitly cover all CMS requirements. Do not substitute a CodingBase link for instruction.
 

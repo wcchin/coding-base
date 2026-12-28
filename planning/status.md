@@ -57,3 +57,7 @@ Added ten supplementary draft readings and a category index; retained the existi
 ## Weeks 1–2 alignment pass (27 December 2026)
 
 Reviewed the readings linked from the first two lecture decks and the weekly pathway (including the Python and programming environments references). Aligned the conceptual framework to Data and Process (internal/external representation, operations/control flow) in the computational thinking reading, domain introductions, reading guide and weekly pathway. Expanded the representation overview and selected values/types, strings, conversion, arithmetic, indexing and input/output explanations to complement lecture examples. Preserved the instructor-approved Variables reading and unchanged navigation/URLs. Documented the current Pyodide input limitation; no runtime changes. This is a targeted content pass, not a final release approval or browser/build validation. Structural taxonomy reconsideration remains deferred until later lecture development.
+
+## Data and Process navigation (29 December 2026)
+
+Reorganised the Data and Process domains into internal representation, external representation, operations and control flow. Four component overview pages connect existing categories; the 102 core readings and 12 supplementary inquiry readings retain their existing source paths. Updated the concept index, topic inventory, reading guide, and editorial guide. The deployment and browser navigation still require verification.

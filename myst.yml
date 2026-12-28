@@ -42,85 +42,93 @@ project:
       - file: topics/foundations/programming-languages/programming-environments.md
   - file: topics/representation/index.md
     children:
-    - file: topics/representation/values-and-data-types/index.md
+    - file: topics/representation/internal-representation.md
       children:
-      - file: topics/representation/values-and-data-types/values-and-literals.md
-      - file: topics/representation/values-and-data-types/integers.md
-      - file: topics/representation/values-and-data-types/floating-point-numbers.md
-      - file: topics/representation/values-and-data-types/boolean-values.md
-      - file: topics/representation/values-and-data-types/strings.md
-      - file: topics/representation/values-and-data-types/none.md
-      - file: topics/representation/values-and-data-types/type-conversion.md
-    - file: topics/representation/variables-and-objects/index.md
+      - file: topics/representation/values-and-data-types/index.md
+        children:
+        - file: topics/representation/values-and-data-types/values-and-literals.md
+        - file: topics/representation/values-and-data-types/integers.md
+        - file: topics/representation/values-and-data-types/floating-point-numbers.md
+        - file: topics/representation/values-and-data-types/boolean-values.md
+        - file: topics/representation/values-and-data-types/strings.md
+        - file: topics/representation/values-and-data-types/none.md
+        - file: topics/representation/values-and-data-types/type-conversion.md
+      - file: topics/representation/variables-and-objects/index.md
+        children:
+        - file: topics/representation/variables-and-objects/variables.md
+        - file: topics/representation/variables-and-objects/objects-and-references.md
+        - file: topics/representation/variables-and-objects/mutability-and-immutability.md
+        - file: topics/representation/variables-and-objects/copying-and-aliasing.md
+      - file: topics/representation/collections/index.md
+        children:
+        - file: topics/representation/collections/lists.md
+        - file: topics/representation/collections/tuples.md
+        - file: topics/representation/collections/dictionaries.md
+        - file: topics/representation/collections/sets.md
+        - file: topics/representation/collections/nested-collections.md
+        - file: topics/representation/collections/sequences.md
+        - file: topics/representation/collections/abstract-data-types.md
+        - file: topics/representation/collections/matrices.md
+    - file: topics/representation/external-representation.md
       children:
-      - file: topics/representation/variables-and-objects/variables.md
-      - file: topics/representation/variables-and-objects/objects-and-references.md
-      - file: topics/representation/variables-and-objects/mutability-and-immutability.md
-      - file: topics/representation/variables-and-objects/copying-and-aliasing.md
-    - file: topics/representation/collections/index.md
-      children:
-      - file: topics/representation/collections/lists.md
-      - file: topics/representation/collections/tuples.md
-      - file: topics/representation/collections/dictionaries.md
-      - file: topics/representation/collections/sets.md
-      - file: topics/representation/collections/nested-collections.md
-      - file: topics/representation/collections/sequences.md
-      - file: topics/representation/collections/abstract-data-types.md
-      - file: topics/representation/collections/matrices.md
-    - file: topics/representation/persistent-data/index.md
-      children:
-      - file: topics/representation/persistent-data/files.md
-      - file: topics/representation/persistent-data/text-files.md
-      - file: topics/representation/persistent-data/csv-files.md
-      - file: topics/representation/persistent-data/structured-records.md
-    - file: topics/representation/visual-representation/index.md
-      children:
-      - file: topics/representation/visual-representation/tables.md
-      - file: topics/representation/visual-representation/charts-and-plots.md
-    - file: topics/representation/multiple-representations.md
+      - file: topics/representation/persistent-data/index.md
+        children:
+        - file: topics/representation/persistent-data/files.md
+        - file: topics/representation/persistent-data/text-files.md
+        - file: topics/representation/persistent-data/csv-files.md
+        - file: topics/representation/persistent-data/structured-records.md
+      - file: topics/representation/visual-representation/index.md
+        children:
+        - file: topics/representation/visual-representation/tables.md
+        - file: topics/representation/visual-representation/charts-and-plots.md
+      - file: topics/representation/multiple-representations.md
   - file: topics/operations/index.md
     children:
-    - file: topics/operations/expressions-and-statements/index.md
+    - file: topics/operations/operations-component.md
       children:
-      - file: topics/operations/expressions-and-statements/expressions-and-statements.md
-      - file: topics/operations/expressions-and-statements/assignment.md
-      - file: topics/operations/expressions-and-statements/arithmetic-operations.md
-      - file: topics/operations/expressions-and-statements/comparison-operations.md
-      - file: topics/operations/expressions-and-statements/logical-operations.md
-      - file: topics/operations/expressions-and-statements/operator-precedence.md
-    - file: topics/operations/control-flow/index.md
+      - file: topics/operations/expressions-and-statements/index.md
+        children:
+        - file: topics/operations/expressions-and-statements/expressions-and-statements.md
+        - file: topics/operations/expressions-and-statements/assignment.md
+        - file: topics/operations/expressions-and-statements/arithmetic-operations.md
+        - file: topics/operations/expressions-and-statements/comparison-operations.md
+        - file: topics/operations/expressions-and-statements/logical-operations.md
+        - file: topics/operations/expressions-and-statements/operator-precedence.md
+      - file: topics/operations/data-manipulation/index.md
+        children:
+        - file: topics/operations/data-manipulation/indexing.md
+        - file: topics/operations/data-manipulation/slicing.md
+        - file: topics/operations/data-manipulation/membership.md
+        - file: topics/operations/data-manipulation/string-manipulation.md
+        - file: topics/operations/data-manipulation/collection-manipulation.md
+        - file: topics/operations/data-manipulation/sequence-processing.md
+        - file: topics/operations/data-manipulation/input-and-output.md
+        - file: topics/operations/data-manipulation/file-operations.md
+    - file: topics/operations/control-flow-component.md
       children:
-      - file: topics/operations/control-flow/sequential-execution.md
-      - file: topics/operations/control-flow/conditional-statements.md
-      - file: topics/operations/control-flow/for-loops.md
-      - file: topics/operations/control-flow/while-loops.md
-      - file: topics/operations/control-flow/nested-control-structures.md
-      - file: topics/operations/control-flow/break-and-continue.md
-    - file: topics/operations/functions/index.md
-      children:
-      - file: topics/operations/functions/functions.md
-      - file: topics/operations/functions/parameters-and-arguments.md
-      - file: topics/operations/functions/return-values.md
-      - file: topics/operations/functions/variable-scope.md
-      - file: topics/operations/functions/built-in-functions.md
-      - file: topics/operations/functions/higher-order-functions.md
-      - file: topics/operations/functions/modules-and-imports.md
-    - file: topics/operations/data-manipulation/index.md
-      children:
-      - file: topics/operations/data-manipulation/indexing.md
-      - file: topics/operations/data-manipulation/slicing.md
-      - file: topics/operations/data-manipulation/membership.md
-      - file: topics/operations/data-manipulation/string-manipulation.md
-      - file: topics/operations/data-manipulation/collection-manipulation.md
-      - file: topics/operations/data-manipulation/sequence-processing.md
-      - file: topics/operations/data-manipulation/input-and-output.md
-      - file: topics/operations/data-manipulation/file-operations.md
-    - file: topics/operations/recursion/index.md
-      children:
-      - file: topics/operations/recursion/recursive-functions.md
-      - file: topics/operations/recursion/base-and-recursive-cases.md
-      - file: topics/operations/recursion/call-stack.md
-      - file: topics/operations/recursion/structural-recursion.md
+      - file: topics/operations/control-flow/index.md
+        children:
+        - file: topics/operations/control-flow/sequential-execution.md
+        - file: topics/operations/control-flow/conditional-statements.md
+        - file: topics/operations/control-flow/for-loops.md
+        - file: topics/operations/control-flow/while-loops.md
+        - file: topics/operations/control-flow/nested-control-structures.md
+        - file: topics/operations/control-flow/break-and-continue.md
+      - file: topics/operations/functions/index.md
+        children:
+        - file: topics/operations/functions/functions.md
+        - file: topics/operations/functions/parameters-and-arguments.md
+        - file: topics/operations/functions/return-values.md
+        - file: topics/operations/functions/variable-scope.md
+        - file: topics/operations/functions/built-in-functions.md
+        - file: topics/operations/functions/higher-order-functions.md
+        - file: topics/operations/functions/modules-and-imports.md
+      - file: topics/operations/recursion/index.md
+        children:
+        - file: topics/operations/recursion/recursive-functions.md
+        - file: topics/operations/recursion/base-and-recursive-cases.md
+        - file: topics/operations/recursion/call-stack.md
+        - file: topics/operations/recursion/structural-recursion.md
   - file: topics/problem-solving/index.md
     children:
     - file: topics/problem-solving/inquiry-approaches/index.md

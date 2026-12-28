@@ -26,9 +26,11 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Syntax and semantics
 - Programming environments
 
-## Representation
+## Data
 
-### Values and data types
+### Internal representation
+
+#### Values and data types
 
 - Values and literals
 - Integers
@@ -38,14 +40,14 @@ The inventory includes planned and draft reference readings. Category pages are 
 - None
 - Type conversion
 
-### Variables and objects
+#### Variables and objects
 
 - Variables
 - Objects and references
 - Mutability and immutability
 - Copying and aliasing
 
-### Collections
+#### Collections
 
 - Lists
 - Tuples
@@ -56,25 +58,29 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Abstract data types
 - Matrices and multidimensional collections
 
-### Persistent data
+### External representation
+
+#### Persistent data
 
 - Files
 - Text files
 - CSV files
 - Structured records
 
-### Visual representation
+#### Visual representation
 
 - Tables
 - Charts and plots
 
-### Cross-cutting representation topics
+#### Cross-cutting representation topics
 
 - Multiple representations
 
-## Operations
+## Process
 
-### Expressions and statements
+### Operations
+
+#### Expressions and statements
 
 - Expressions and statements
 - Assignment
@@ -83,26 +89,7 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Logical operations
 - Operator precedence
 
-### Control flow
-
-- Sequential execution
-- Conditional statements
-- For loops
-- While loops
-- Nested control structures
-- Break and continue
-
-### Functions
-
-- Functions
-- Parameters and arguments
-- Return values
-- Variable scope
-- Built-in functions
-- Higher-order functions
-- Modules and imports
-
-### Data manipulation
+#### Data manipulation
 
 - Indexing
 - Slicing
@@ -113,7 +100,28 @@ The inventory includes planned and draft reference readings. Category pages are 
 - Input and output
 - File operations
 
-### Recursion
+### Control flow
+
+#### Control flow constructs
+
+- Sequential execution
+- Conditional statements
+- For loops
+- While loops
+- Nested control structures
+- Break and continue
+
+#### Functions
+
+- Functions
+- Parameters and arguments
+- Return values
+- Variable scope
+- Built-in functions
+- Higher-order functions
+- Modules and imports
+
+#### Recursion
 
 - Recursive functions
 - Base and recursive cases

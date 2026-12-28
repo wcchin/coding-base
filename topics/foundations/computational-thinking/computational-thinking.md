@@ -80,5 +80,5 @@ Two durations in minutes, add them and divide by two; e.g. 20 and 30 yield 25 mi
 - [Algorithms](algorithms.md)
 - [Problem definition](../../problem-solving/problem-formulation/problem-definition.md)
 - [Abstraction and decomposition](abstraction-and-decomposition.md)
-- [Representation](../../representation/index.md)
-- [Operations and control flow](../../operations/index.md)
+- [Data](../../representation/index.md): [Internal representation](../../representation/internal-representation.md) and [External representation](../../representation/external-representation.md)
+- [Process](../../operations/index.md): [Operations](../../operations/operations-component.md) and [Control flow](../../operations/control-flow-component.md)

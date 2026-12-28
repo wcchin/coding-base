@@ -26,9 +26,11 @@ Browse by domain and category.
 - [Syntax and semantics](topics/foundations/programming-languages/syntax-and-semantics.md)
 - [Programming environments](topics/foundations/programming-languages/programming-environments.md)
 
-## Representation
+## Data
 
-### Values and data types
+### Internal representation
+
+#### Values and data types
 
 - [Values and literals](topics/representation/values-and-data-types/values-and-literals.md)
 - [Integers](topics/representation/values-and-data-types/integers.md)
@@ -38,14 +40,14 @@ Browse by domain and category.
 - [None](topics/representation/values-and-data-types/none.md)
 - [Type conversion](topics/representation/values-and-data-types/type-conversion.md)
 
-### Variables and objects
+#### Variables and objects
 
 - [Variables](topics/representation/variables-and-objects/variables.md)
 - [Objects and references](topics/representation/variables-and-objects/objects-and-references.md)
 - [Mutability and immutability](topics/representation/variables-and-objects/mutability-and-immutability.md)
 - [Copying and aliasing](topics/representation/variables-and-objects/copying-and-aliasing.md)
 
-### Collections
+#### Collections
 
 - [Lists](topics/representation/collections/lists.md)
 - [Tuples](topics/representation/collections/tuples.md)
@@ -56,25 +58,29 @@ Browse by domain and category.
 - [Abstract data types](topics/representation/collections/abstract-data-types.md)
 - [Matrices and multidimensional collections](topics/representation/collections/matrices.md)
 
-### Persistent data
+### External representation
+
+#### Persistent data
 
 - [Files](topics/representation/persistent-data/files.md)
 - [Text files](topics/representation/persistent-data/text-files.md)
 - [CSV files](topics/representation/persistent-data/csv-files.md)
 - [Structured records](topics/representation/persistent-data/structured-records.md)
 
-### Visual representation
+#### Visual representation
 
 - [Tables](topics/representation/visual-representation/tables.md)
 - [Charts and plots](topics/representation/visual-representation/charts-and-plots.md)
 
-### Cross-cutting representation topics
+#### Cross-cutting representation topics
 
 - [Multiple representations](topics/representation/multiple-representations.md)
 
-## Operations
+## Process
 
-### Expressions and statements
+### Operations
+
+#### Expressions and statements
 
 - [Expressions and statements](topics/operations/expressions-and-statements/expressions-and-statements.md)
 - [Assignment](topics/operations/expressions-and-statements/assignment.md)
@@ -83,26 +89,7 @@ Browse by domain and category.
 - [Logical operations](topics/operations/expressions-and-statements/logical-operations.md)
 - [Operator precedence](topics/operations/expressions-and-statements/operator-precedence.md)
 
-### Control flow
-
-- [Sequential execution](topics/operations/control-flow/sequential-execution.md)
-- [Conditional statements](topics/operations/control-flow/conditional-statements.md)
-- [For loops](topics/operations/control-flow/for-loops.md)
-- [While loops](topics/operations/control-flow/while-loops.md)
-- [Nested control structures](topics/operations/control-flow/nested-control-structures.md)
-- [Break and continue](topics/operations/control-flow/break-and-continue.md)
-
-### Functions
-
-- [Functions](topics/operations/functions/functions.md)
-- [Parameters and arguments](topics/operations/functions/parameters-and-arguments.md)
-- [Return values](topics/operations/functions/return-values.md)
-- [Variable scope](topics/operations/functions/variable-scope.md)
-- [Built-in functions](topics/operations/functions/built-in-functions.md)
-- [Higher-order functions](topics/operations/functions/higher-order-functions.md)
-- [Modules and imports](topics/operations/functions/modules-and-imports.md)
-
-### Data manipulation
+#### Data manipulation
 
 - [Indexing](topics/operations/data-manipulation/indexing.md)
 - [Slicing](topics/operations/data-manipulation/slicing.md)
@@ -113,7 +100,28 @@ Browse by domain and category.
 - [Input and output](topics/operations/data-manipulation/input-and-output.md)
 - [File operations](topics/operations/data-manipulation/file-operations.md)
 
-### Recursion
+### Control flow
+
+#### Control flow constructs
+
+- [Sequential execution](topics/operations/control-flow/sequential-execution.md)
+- [Conditional statements](topics/operations/control-flow/conditional-statements.md)
+- [For loops](topics/operations/control-flow/for-loops.md)
+- [While loops](topics/operations/control-flow/while-loops.md)
+- [Nested control structures](topics/operations/control-flow/nested-control-structures.md)
+- [Break and continue](topics/operations/control-flow/break-and-continue.md)
+
+#### Functions
+
+- [Functions](topics/operations/functions/functions.md)
+- [Parameters and arguments](topics/operations/functions/parameters-and-arguments.md)
+- [Return values](topics/operations/functions/return-values.md)
+- [Variable scope](topics/operations/functions/variable-scope.md)
+- [Built-in functions](topics/operations/functions/built-in-functions.md)
+- [Higher-order functions](topics/operations/functions/higher-order-functions.md)
+- [Modules and imports](topics/operations/functions/modules-and-imports.md)
+
+#### Recursion
 
 - [Recursive functions](topics/operations/recursion/recursive-functions.md)
 - [Base and recursive cases](topics/operations/recursion/base-and-recursive-cases.md)

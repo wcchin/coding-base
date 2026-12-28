@@ -1,6 +1,6 @@
-# Representation
+# Data
 
-Representation is how we encode, organise, store and present information. In the [Data and Process framework](../foundations/computational-thinking/computational-thinking.md), this reference domain broadly corresponds to **Data**.
+Data is what we work with. Representation is how we encode, organise, store and present information. In the [Data and Process framework](../foundations/computational-thinking/computational-thinking.md), Data comprises internal and external representation.
 
 ## Internal and external representation
 
@@ -26,11 +26,9 @@ If we store only whether a trip took less than 30 minutes, we can count short tr
 
 A table can help readers look up individual observations, while a chart can help them compare observations. A machine-readable file allows another program to analyse the observations. A well-chosen representation preserves the information needed by the question, supports valid operations and communicates meaning.
 
-## Topics
+## Components
 
-- [Values and data types](values-and-data-types/index.md)
-- [Variables and objects](variables-and-objects/index.md)
-- [Collections](collections/index.md)
-- [Persistent data](persistent-data/index.md)
-- [Visual representation](visual-representation/index.md)
-- [Multiple representations](multiple-representations.md)
+- [Internal representation](internal-representation.md) — values, types, variables, objects and collections.
+- [External representation](external-representation.md) — input and output formats, persistent data, tables, charts and multiple representations.
+
+See [Process](../operations/index.md) for the operations and control flow that act on data.
